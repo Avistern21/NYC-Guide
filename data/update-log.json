@@ -1,5 +1,5 @@
 {
- "ran": "2026-11-29T09:58:23.718Z",
+ "ran": "2026-11-30T10:31:04.246Z",
  "venueImages": {
   "ok": [
    "the-joyce-theater",
@@ -17,11 +17,10 @@
    "brooklyn-museum",
    "neue-galerie",
    "noguchi-museum",
-   "new-museum",
    "the-studio-museum-in-harlem",
-   "international-center-of-photography",
    "david-zwirner",
    "gagosian",
+   "hauser-wirth",
    "gladstone-gallery",
    "levy-gorvy-dayan",
    "p-wicked",
@@ -34,7 +33,11 @@
   ],
   "failed": [
    {
-    "id": "hauser-wirth",
+    "id": "new-museum",
+    "reason": "image HTTP 429"
+   },
+   {
+    "id": "international-center-of-photography",
     "reason": "image HTTP 429"
    },
    {
@@ -191,6 +194,10 @@
   "failed": 0
  },
  "feedsFailed": [
+  {
+   "name": "WSJ Review",
+   "reason": "no articles found in feed"
+  },
   {
    "name": "WSJ Review",
    "reason": "no articles found in feed"

@@ -2,6 +2,15 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "Arts Calendar: Happenings for the Week of November 29",
+   "url": "https://www.wsj.com/arts-culture/fine-art/arts-calendar-happenings-for-the-week-of-november-29-airdigital-6ab36fe5?mod=rss_artsculture",
+   "date": "2026-11-29",
+   "blurb": "Pedro Pascal is a cellist in crisis in ‘Behemoth!,’ a legal drama starring Rosamund Pike comes to Broadway, Art Basel and a tsunami of other creative events wash over Miami, and more.",
+   "image": "https://opinion-images.wsj.net/im-81764769",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
    "title": "Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85",
    "url": "https://www.wsj.com/arts-culture/music/beach-boys-frontman-mike-love-the-voice-of-california-cool-dies-at-85-13e5d0e9?mod=rss_artsculture",
    "date": "2026-11-29",
@@ -47,21 +56,21 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Hard Art’ Review: Between Identity and Invention at MoMA PS1",
-   "url": "https://www.wsj.com/arts-culture/fine-art/hard-art-review-between-identity-and-invention-at-moma-ps1-airdigital-350c91f9?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "An exhibition looks at abstract art made by black Americans, highlighting the ways they engaged with the history of non-objectivity while forging their own path.",
-   "image": "https://opinion-images.wsj.net/im-84292975",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘The Hunchback, Soul of Paris’ Review: A Netflix Twist on Victor Hugo",
    "url": "https://www.wsj.com/arts-culture/television/the-hunchback-soul-of-paris-review-a-netflix-twist-on-victor-hugo-a3c3fafd?mod=rss_artsculture",
    "date": "2026-11-27",
    "blurb": "A French film starring Vincent Cassel loosely adapts the classic novel, moving it from the 15th century to the continuing political ferment of the 19th.",
    "image": "https://opinion-images.wsj.net/im-33898393",
    "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Hard Art’ Review: Between Identity and Invention at MoMA PS1",
+   "url": "https://www.wsj.com/arts-culture/fine-art/hard-art-review-between-identity-and-invention-at-moma-ps1-airdigital-350c91f9?mod=rss_artsculture",
+   "date": "2026-11-27",
+   "blurb": "An exhibition looks at abstract art made by black Americans, highlighting the ways they engaged with the history of non-objectivity while forging their own path.",
+   "image": "https://opinion-images.wsj.net/im-84292975",
+   "section": "Art Review"
   },
   {
    "source": "WSJ Review",
@@ -218,15 +227,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "How Much Do You Know About Wine? Take Our Test",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/wine-quiz-test-wine-knowledge-52087dd5?mod=rss_lifestyle",
-   "date": "2026-11-22",
-   "blurb": "The Wall Street Journal has taught you a lot about wine over the years. Let’s see how much you’ve picked up.",
-   "image": "https://images.wsj.net/im-00067357",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘Paris Couture’ Review: Seams and High Style in Minneapolis",
    "url": "https://www.wsj.com/arts-culture/fine-art/paris-couture-review-seams-and-high-style-in-minneapolis-683bcced?mod=rss_artsculture",
    "date": "2026-11-21",
@@ -263,29 +263,11 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Liz Diller & Ric Scofidio: Architect Provocateurs’ Review: A Couple’s Urban Visions",
-   "url": "https://www.wsj.com/arts-culture/television/liz-diller-ric-scofidio-architect-provocateurs-review-a-couples-urban-visions-5b0bcbe9?mod=rss_artsculture",
-   "date": "2026-11-19",
-   "blurb": "This ‘American Masters’ special on PBS highlights the work of the married architects, who have shaped New York and other cities through such projects as the High Line and the Juilliard School.",
-   "image": "https://opinion-images.wsj.net/im-68741189",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Extremely Rare Hilma af Klint Sells for $12.7 Million, About 16 Times Its High Estimate",
    "url": "https://www.wsj.com/arts-culture/fine-art/hilma-af-klint-sale-682283b5?mod=rss_artsculture",
    "date": "2026-11-19",
    "blurb": "It’s been three decades since an abstract painting by the world’s first abstract artist was auctioned. Most of her work is locked away in a foundation.",
    "image": "https://images.wsj.net/im-07044922",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Holiday Gift Books: Art",
-   "url": "https://www.wsj.com/arts-culture/fine-art/holiday-gift-books-art-98029fd2?mod=rss_artsculture",
-   "date": "2026-11-19",
-   "blurb": "Portraits big and small, the genius of Albrecht Dürer, prints from 1890s Paris and more.",
-   "image": "https://opinion-images.wsj.net/im-14749845",
    "section": "Art Review"
   },
   {
