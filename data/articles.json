@@ -2,6 +2,42 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "The Family Fights Behind the Beach Boys’ Sunny Vibes",
+   "url": "https://www.wsj.com/arts-culture/music/the-family-fights-behind-the-beach-boys-sunny-vibes-7aeb8c28?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The conflict between Mike Love’s more commercial approach and Brian Wilson’s wildly praised creative genius caused strain.",
+   "image": "https://images.wsj.net/im-74780483",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "What to Watch: The 14 Best Movies and TV Shows of November",
+   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-the-14-best-movies-and-tv-shows-of-november-3fd6a873?mod=rss_artsculture",
+   "date": "2026-11-30",
+   "blurb": "John Malkovich plays a longtime CIA agent, the making of ‘Rocky’ becomes an underdog drama of its own, Netflix’s spy series ‘Black Doves’ returns, and much, much more.",
+   "image": "https://opinion-images.wsj.net/im-92157125",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "What We Listened to This Fall",
+   "url": "https://www.wsj.com/arts-culture/music/what-we-listened-to-this-fall-a05667b4?mod=rss_artsculture",
+   "date": "2026-11-30",
+   "blurb": "Beck and Bernie Taupin issued folky records; Cameron Winter displayed his singular style at Carnegie Hall; archival releases highlighted the jazz brilliance of Jelly Roll Morton and Dave Holland; and much, much more.",
+   "image": "https://opinion-images.wsj.net/im-30823610",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best TV Shows of 2026: Room for the Original",
+   "url": "https://www.wsj.com/arts-culture/television/the-best-tv-shows-of-2026-the-pitt-widows-bay-the-diplomat-american-classic-07755a4c?mod=rss_artsculture",
+   "date": "2026-11-30",
+   "blurb": "Amid a television landscape clogged with reboots and spinoffs, series such as ‘The Diplomat,’ ‘Widow’s Bay’ and ‘American Classic’ stood out.",
+   "image": "https://opinion-images.wsj.net/im-39499119",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
    "title": "Arts Calendar: Happenings for the Week of November 29",
    "url": "https://www.wsj.com/arts-culture/fine-art/arts-calendar-happenings-for-the-week-of-november-29-airdigital-6ab36fe5?mod=rss_artsculture",
    "date": "2026-11-29",
@@ -38,11 +74,11 @@
   },
   {
    "source": "WSJ Review",
-   "title": "The 13 New Movies and Shows to See This Holiday Season",
-   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-in-december-2026-7a05d07f?mod=rss_artsculture",
+   "title": "‘The Hunchback, Soul of Paris’ Review: A Netflix Twist on Victor Hugo",
+   "url": "https://www.wsj.com/arts-culture/television/the-hunchback-soul-of-paris-review-a-netflix-twist-on-victor-hugo-a3c3fafd?mod=rss_artsculture",
    "date": "2026-11-27",
-   "blurb": "Big blockbusters, emotional indies and a highly anticipated “Harry Potter” remake to watch when you’ve run out of things to talk about with family.",
-   "image": "https://images.wsj.net/im-59559317",
+   "blurb": "A French film starring Vincent Cassel loosely adapts the classic novel, moving it from the 15th century to the continuing political ferment of the 19th.",
+   "image": "https://opinion-images.wsj.net/im-33898393",
    "section": "Film & TV"
   },
   {
@@ -56,21 +92,21 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘The Hunchback, Soul of Paris’ Review: A Netflix Twist on Victor Hugo",
-   "url": "https://www.wsj.com/arts-culture/television/the-hunchback-soul-of-paris-review-a-netflix-twist-on-victor-hugo-a3c3fafd?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "A French film starring Vincent Cassel loosely adapts the classic novel, moving it from the 15th century to the continuing political ferment of the 19th.",
-   "image": "https://opinion-images.wsj.net/im-33898393",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘Hard Art’ Review: Between Identity and Invention at MoMA PS1",
    "url": "https://www.wsj.com/arts-culture/fine-art/hard-art-review-between-identity-and-invention-at-moma-ps1-airdigital-350c91f9?mod=rss_artsculture",
    "date": "2026-11-27",
    "blurb": "An exhibition looks at abstract art made by black Americans, highlighting the ways they engaged with the history of non-objectivity while forging their own path.",
    "image": "https://opinion-images.wsj.net/im-84292975",
    "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The 13 New Movies and Shows to See This Holiday Season",
+   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-in-december-2026-7a05d07f?mod=rss_artsculture",
+   "date": "2026-11-27",
+   "blurb": "Big blockbusters, emotional indies and a highly anticipated “Harry Potter” remake to watch when you’ve run out of things to talk about with family.",
+   "image": "https://images.wsj.net/im-59559317",
+   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -173,15 +209,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "The Long Wait for the Beatles Biopics Is Giving Fans Plenty to Obsess Over",
-   "url": "https://www.wsj.com/arts-culture/film/beatles-biopic-2028-57a2b3f3?mod=rss_artsculture",
-   "date": "2026-11-24",
-   "blurb": "The Sam Mendes-directed movies aren’t out for well over a year, but that hasn’t stopped fans from scrutinizing everything from the actors’s wigs to their heights.",
-   "image": "https://images.wsj.net/im-13220105",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘A Whole System Of’ and ‘Zo’ Review: Matthew Shipp and William Parker’s Unbreakable Bond",
    "url": "https://www.wsj.com/arts-culture/music/a-whole-system-of-and-zo-review-matthew-shipp-and-william-parkers-unbreakable-bond-d5b0e183?mod=rss_artsculture",
    "date": "2026-11-23",
@@ -263,15 +290,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Extremely Rare Hilma af Klint Sells for $12.7 Million, About 16 Times Its High Estimate",
-   "url": "https://www.wsj.com/arts-culture/fine-art/hilma-af-klint-sale-682283b5?mod=rss_artsculture",
-   "date": "2026-11-19",
-   "blurb": "It’s been three decades since an abstract painting by the world’s first abstract artist was auctioned. Most of her work is locked away in a foundation.",
-   "image": "https://images.wsj.net/im-07044922",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Holiday Gift Books: Food",
    "url": "https://www.wsj.com/arts-culture/food-cooking/holiday-gift-books-food-e38ebb84?mod=rss_artsculture",
    "date": "2026-11-19",
@@ -286,15 +304,6 @@
    "date": "2026-11-18",
    "blurb": "Leoš Janáček’s work about a mother who loses her child under horrific circumstances gets an astute production starring Asmik Grigorian; plus, at Carnegie Hall, Gustavo Dudamel conducted a sumptuous if theatrically…",
    "image": "https://opinion-images.wsj.net/im-84447695",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "At the Nordic Soundscapes Festival, a Quicksilver Final Symphony",
-   "url": "https://www.wsj.com/arts-culture/music/at-the-nordic-soundscapes-festival-a-quicksilver-final-symphony-8f05b2cd?mod=rss_artsculture",
-   "date": "2026-11-17",
-   "blurb": "The Danish composer Carl Nielsen’s last symphony, conducted by Osmo Vänskä, proved a highlight of the Minnesota Orchestra’s merry celebration of music from northern climes.",
-   "image": "https://opinion-images.wsj.net/im-66155398",
    "section": "Music Review"
   }
  ],

@@ -1,5 +1,5 @@
 {
- "ran": "2026-11-30T10:31:04.246Z",
+ "ran": "2026-12-01T11:22:15.262Z",
  "venueImages": {
   "ok": [
    "the-joyce-theater",
@@ -17,10 +17,11 @@
    "brooklyn-museum",
    "neue-galerie",
    "noguchi-museum",
+   "new-museum",
    "the-studio-museum-in-harlem",
+   "international-center-of-photography",
    "david-zwirner",
    "gagosian",
-   "hauser-wirth",
    "gladstone-gallery",
    "levy-gorvy-dayan",
    "p-wicked",
@@ -33,12 +34,8 @@
   ],
   "failed": [
    {
-    "id": "new-museum",
-    "reason": "image HTTP 429"
-   },
-   {
-    "id": "international-center-of-photography",
-    "reason": "image HTTP 429"
+    "id": "hauser-wirth",
+    "reason": "wikipedia HTTP 429"
    },
    {
     "id": "p-the-lion-king",
