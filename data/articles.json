@@ -2,6 +2,69 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
+   "url": "https://www.wsj.com/arts-culture/fine-art/the-hirshhorn-museum-transforms-its-sculpture-gardenfor-the-worse-9bfb4834?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The Washington institution has robbed the garden, formerly a gem of the National Mall, of its essential feeling of introspection and enclosure.",
+   "image": "https://opinion-images.wsj.net/im-88389767",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The Bend in the River’ Review: A Documentary on Time’s Flow",
+   "url": "https://www.wsj.com/arts-culture/television/the-bend-in-the-river-review-a-documentary-on-times-flow-745e5686?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "Coming to Netflix, director Robb Moss’s follow-up to two earlier films tracks the same group of friends and river-rafters across decades.",
+   "image": "https://opinion-images.wsj.net/im-30767509",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Idiots’ Review: Dimwits on a Mission on AMC+",
+   "url": "https://www.wsj.com/arts-culture/television/idiots-review-dimwits-on-a-mission-on-amc-4e998ee6?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "Two men are assigned to deliver a manipulative, privileged youth to rehab in this road movie from Macon Blair.",
+   "image": "https://opinion-images.wsj.net/im-26793538",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Remembering Michael Caine, an Actor of Great Gifts and No Pretense",
+   "url": "https://www.wsj.com/arts-culture/film/remembering-michael-caine-an-actor-of-great-gifts-and-no-pretense-b4280ab1?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The British performer, who died Tuesday at age 93, brought his considerable Cockney charm and talent to a career that ranged from 1966’s ‘Alfie’ to the ‘Dark Knight’ movies.",
+   "image": "https://opinion-images.wsj.net/im-07810247",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘O\\I’ by Peter Gabriel Review: A Marvelous, Moody Album",
+   "url": "https://www.wsj.com/arts-culture/music/o-i-by-peter-gabriel-review-a-marvelous-moody-album-3b5bd4c1?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The singer-songwriter dwells on what it means to be human in the AI age on a new record, which returns to the dual-mixes concept of his previous release.",
+   "image": "https://opinion-images.wsj.net/im-81243973",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Tom Petty and the Heartbreakers’ Turns 50",
+   "url": "https://www.wsj.com/arts-culture/music/tom-petty-and-the-heartbreakers-turns-50-767a40c1?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The band’s debut album is an energetic heartland-rock classic, full of clever stylistic shifts that nod to its influences.",
+   "image": "https://opinion-images.wsj.net/im-24035952",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best Music of 2026: Many Happy Returns",
+   "url": "https://www.wsj.com/arts-culture/music/the-best-music-of-2026-many-happy-returns-2d484ea2?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "Among the year’s finest releases are albums from artists who hadn’t issued new LPs in several years—including Boards of Canada, the Olivia Tremor Control and the Strokes.",
+   "image": "https://opinion-images.wsj.net/im-80877427",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
    "title": "The Family Fights Behind the Beach Boys’ Sunny Vibes",
    "url": "https://www.wsj.com/arts-culture/music/the-family-fights-behind-the-beach-boys-sunny-vibes-7aeb8c28?mod=rss_artsculture",
    "date": "2026-12-01",
@@ -11,11 +74,20 @@
   },
   {
    "source": "WSJ Review",
-   "title": "What to Watch: The 14 Best Movies and TV Shows of November",
-   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-the-14-best-movies-and-tv-shows-of-november-3fd6a873?mod=rss_artsculture",
-   "date": "2026-11-30",
-   "blurb": "John Malkovich plays a longtime CIA agent, the making of ‘Rocky’ becomes an underdog drama of its own, Netflix’s spy series ‘Black Doves’ returns, and much, much more.",
-   "image": "https://opinion-images.wsj.net/im-92157125",
+   "title": "Michael Caine, Cockney Striver Turned Oscar-Winning Actor, Dies at 93",
+   "url": "https://www.wsj.com/arts-culture/film/michael-caine-cockney-striver-turned-oscar-winning-actor-dies-at-93-0af1c115?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The British leading man, who played “Alfie” in the ’60s and Alfred in the “Dark Knight” trilogy, was a natural performer “incapable of an unreal moment.”",
+   "image": "https://images.wsj.net/im-58343255",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Andrew Scott on How He Constantly Learns From His Characters",
+   "url": "https://www.wsj.com/arts-culture/film/andrew-scott-on-how-he-constantly-learns-from-his-characters-f0f31400?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "Watch the actor reflect on what he learned about life from playing a dying actor, why he enjoys playing villains and more.",
+   "image": "https://images.wsj.net/im-98244535",
    "section": "Film & TV"
   },
   {
@@ -38,12 +110,12 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Arts Calendar: Happenings for the Week of November 29",
-   "url": "https://www.wsj.com/arts-culture/fine-art/arts-calendar-happenings-for-the-week-of-november-29-airdigital-6ab36fe5?mod=rss_artsculture",
-   "date": "2026-11-29",
-   "blurb": "Pedro Pascal is a cellist in crisis in ‘Behemoth!,’ a legal drama starring Rosamund Pike comes to Broadway, Art Basel and a tsunami of other creative events wash over Miami, and more.",
-   "image": "https://opinion-images.wsj.net/im-81764769",
-   "section": "Art Review"
+   "title": "What to Watch: The 14 Best Movies and TV Shows of November",
+   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-the-14-best-movies-and-tv-shows-of-november-3fd6a873?mod=rss_artsculture",
+   "date": "2026-11-30",
+   "blurb": "John Malkovich plays a longtime CIA agent, the making of ‘Rocky’ becomes an underdog drama of its own, Netflix’s spy series ‘Black Doves’ returns, and much, much more.",
+   "image": "https://opinion-images.wsj.net/im-92157125",
+   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -56,21 +128,21 @@
   },
   {
    "source": "WSJ Review",
+   "title": "Arts Calendar: Happenings for the Week of November 29",
+   "url": "https://www.wsj.com/arts-culture/fine-art/arts-calendar-happenings-for-the-week-of-november-29-airdigital-6ab36fe5?mod=rss_artsculture",
+   "date": "2026-11-29",
+   "blurb": "Pedro Pascal is a cellist in crisis in ‘Behemoth!,’ a legal drama starring Rosamund Pike comes to Broadway, Art Basel and a tsunami of other creative events wash over Miami, and more.",
+   "image": "https://opinion-images.wsj.net/im-81764769",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
    "title": "15 Books We Read This Week",
    "url": "https://www.wsj.com/arts-culture/books/15-books-we-read-this-week-27aae8e8?mod=rss_artsculture",
    "date": "2026-11-27",
    "blurb": "The telephone revolution, Charlemagne and the making of Europe, an actor of character and more.",
    "image": "https://opinion-images.wsj.net/im-38204043",
    "section": "Arts Calendar"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Best Movies of 2026: Hollywood Bounces Back",
-   "url": "https://www.wsj.com/arts-culture/film/the-best-movies-of-2026-hollywood-bounces-back-ad503cb9?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "This year was one of commercial and creative rebounds for the film industry, with soaring epics like ‘The Odyssey’ and such smaller-scale character studies as ‘Wild Horse Nine.’",
-   "image": "https://opinion-images.wsj.net/im-12229452",
-   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -98,6 +170,15 @@
    "blurb": "An exhibition looks at abstract art made by black Americans, highlighting the ways they engaged with the history of non-objectivity while forging their own path.",
    "image": "https://opinion-images.wsj.net/im-84292975",
    "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best Movies of 2026: Hollywood Bounces Back",
+   "url": "https://www.wsj.com/arts-culture/film/the-best-movies-of-2026-hollywood-bounces-back-ad503cb9?mod=rss_artsculture",
+   "date": "2026-11-27",
+   "blurb": "This year was one of commercial and creative rebounds for the film industry, with soaring epics like ‘The Odyssey’ and such smaller-scale character studies as ‘Wild Horse Nine.’",
+   "image": "https://opinion-images.wsj.net/im-12229452",
+   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -133,42 +214,6 @@
    "date": "2026-11-25",
    "blurb": "A miserable man arrives in a village that is home to a boy who seemingly relieves people of their suffering in Paolo Strippoli’s unsettling feature on Shudder.",
    "image": "https://opinion-images.wsj.net/im-47679807",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘All of a Sudden’ Review: Ryusuke Hamaguchi’s Humane Drama",
-   "url": "https://www.wsj.com/arts-culture/film/all-of-a-sudden-review-ryusuke-hamaguchis-humane-drama-02b46d80?mod=rss_artsculture",
-   "date": "2026-11-25",
-   "blurb": "The Japanese director’s expansive, moving new film focuses on the friendship between a woman who runs a nursing home and a stage director.",
-   "image": "https://opinion-images.wsj.net/im-66657308",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Further Mis-Adventures of Cliff Booth’ Review: A Wandering Tarantino Tale",
-   "url": "https://www.wsj.com/arts-culture/film/the-further-mis-adventures-of-cliff-booth-review-a-wandering-tarantino-tale-15da0132?mod=rss_artsculture",
-   "date": "2026-11-25",
-   "blurb": "The filmmaker’s digressive screenplay of this ‘Once Upon a Time . . . in Hollywood’ follow-up, starring Brad Pitt, is discordantly directed by David Fincher.",
-   "image": "https://opinion-images.wsj.net/im-10222192",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Hexed’ Review: A Disney Movie in Need of Magic",
-   "url": "https://www.wsj.com/arts-culture/film/hexed-review-a-disney-movie-in-need-of-magic-9a3f6a15?mod=rss_artsculture",
-   "date": "2026-11-25",
-   "blurb": "The animation studio’s new teen-witch story, featuring the voices of Hailee Steinfeld, Rashida Jones and Jodie Foster, is a hash of familiar ideas.",
-   "image": "https://opinion-images.wsj.net/im-35332126",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Football and WWII Collide in a New Movie by the ‘Friday Night Lights’ Team",
-   "url": "https://www.wsj.com/arts-culture/film/friday-night-lights-the-mosquito-bowl-buzz-bissinger-56a518c9?mod=rss_artsculture",
-   "date": "2026-11-25",
-   "blurb": "Second cousins Peter Berg and Buzz Bissinger have come together again for “The Mosquito Bowl.”",
-   "image": "https://images.wsj.net/im-28890396",
    "section": "Film & TV"
   },
   {
@@ -227,15 +272,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Arts Calendar: Happenings for the Week of November 22",
-   "url": "https://www.wsj.com/arts-culture/television/arts-calendar-happenings-for-the-week-of-november-22-airdigital-72dcf981?mod=rss_artsculture",
-   "date": "2026-11-22",
-   "blurb": "The stars assemble for a Focker proposal, Amy Poehler hopes to unearth comedy magic with the archaeology sitcom ‘Dig,’ a massive museum opens in Brussels, and more.",
-   "image": "https://opinion-images.wsj.net/im-78021542",
-   "section": "Arts Calendar"
-  },
-  {
-   "source": "WSJ Review",
    "title": "How Much Do You Know About Wine? Take Our Test",
    "url": "https://www.wsj.com/arts-culture/food-cooking/wine-quiz-test-wine-knowledge-52087dd5?mod=rss_artsculture",
    "date": "2026-11-22",
@@ -259,24 +295,6 @@
    "date": "2026-11-21",
    "blurb": "The Minneapolis Institute of Art features more than 80 couture masterpieces in an exhibition that traces the emergence of the elite industry and its shifting fashions.",
    "image": "https://opinion-images.wsj.net/im-35826133",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Scoring for the Beatles",
-   "url": "https://www.wsj.com/arts-culture/music/george-martin-review-scoring-for-the-beatles-80618b89?mod=rss_artsculture",
-   "date": "2026-11-20",
-   "blurb": "‘George Martin: The Scores’ reveals how the producer propelled the Beatles and pop music to unimagined heights.",
-   "image": "https://opinion-images.wsj.net/im-34346334",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Arthur Jafa: I Am Tony’ Review: Images in Conversation at the New Museum",
-   "url": "https://www.wsj.com/arts-culture/fine-art/arthur-jafa-i-am-tony-review-images-in-conversation-at-the-new-museum-airdigital-75f3610e?mod=rss_artsculture",
-   "date": "2026-11-20",
-   "blurb": "In his largest museum survey ever, the cinematographer and artist juxtaposes often unrelated pictures to shape new narratives.",
-   "image": "https://opinion-images.wsj.net/im-42641498",
    "section": "Art Review"
   },
   {
