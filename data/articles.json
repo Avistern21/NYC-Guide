@@ -2,6 +2,42 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "The Best Art Exhibitions of 2026: History on Dazzling Display",
+   "url": "https://www.wsj.com/arts-culture/fine-art/the-best-art-exhibitions-of-2026-history-on-dazzling-display-771faec3?mod=rss_artsculture",
+   "date": "2026-12-02",
+   "blurb": "The year’s great shows ranged from the Renaissance wonders of Raphael and the Della Robbias to such modern artists as Jackson Pollock and Lee Krasner.",
+   "image": "https://opinion-images.wsj.net/im-49306511",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best Work at Untitled Art, Miami Beach",
+   "url": "https://www.wsj.com/arts-culture/fine-art/the-best-work-at-untitled-art-miami-beach-airdigital-c4837640?mod=rss_artsculture",
+   "date": "2026-12-02",
+   "blurb": "The annual fair is less exuberant than usual, but standout art emerged in the form of Surrealist works, Australian aboriginal paintings and sly critiques of consumerism.",
+   "image": "https://opinion-images.wsj.net/im-23495655",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best Art at NADA Miami 2026",
+   "url": "https://www.wsj.com/arts-culture/fine-art/the-best-art-at-nada-miami-2026-airdigital-dd984701?mod=rss_artsculture",
+   "date": "2026-12-02",
+   "blurb": "Abstract Icelandic landscapes, animal-focused works and neofuturist sculptures were among the highlights at an otherwise unusually prosaic art fair.",
+   "image": "https://opinion-images.wsj.net/im-42452260",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "How Michael Caine Made This Over 30-Year-Old Movie Bigger Each Year",
+   "url": "https://www.wsj.com/arts-culture/film/michael-caine-the-muppet-christmas-carol-ebenezer-scrooge-0b209914?mod=rss_artsculture",
+   "date": "2026-12-02",
+   "blurb": "The star, who died Tuesday, played Ebenezer Scrooge with thespian gravitas in “The Muppet Christmas Carol.”",
+   "image": "https://images.wsj.net/im-63320546",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
    "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-hirshhorn-museum-transforms-its-sculpture-gardenfor-the-worse-9bfb4834?mod=rss_artsculture",
    "date": "2026-12-01",
@@ -137,15 +173,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "15 Books We Read This Week",
-   "url": "https://www.wsj.com/arts-culture/books/15-books-we-read-this-week-27aae8e8?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "The telephone revolution, Charlemagne and the making of Europe, an actor of character and more.",
-   "image": "https://opinion-images.wsj.net/im-38204043",
-   "section": "Arts Calendar"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘The Hunchback, Soul of Paris’ Review: A Netflix Twist on Victor Hugo",
    "url": "https://www.wsj.com/arts-culture/television/the-hunchback-soul-of-paris-review-a-netflix-twist-on-victor-hugo-a3c3fafd?mod=rss_artsculture",
    "date": "2026-11-27",
@@ -218,15 +245,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Thanatos’ by Atlas Sound Review: An Album Full of Atmosphere",
-   "url": "https://www.wsj.com/arts-culture/music/thanatos-by-atlas-sound-review-an-album-full-of-atmosphere-f9ccb29a?mod=rss_artsculture",
-   "date": "2026-11-24",
-   "blurb": "Deerhunter frontman Bradford Cox returns with his solo project’s fourth LP, an often claustrophobic work of striking sonic textures.",
-   "image": "https://opinion-images.wsj.net/im-95845049",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘Blade Runner 2099’ Review: Replicating a Sci-Fi World on Prime",
    "url": "https://www.wsj.com/arts-culture/television/blade-runner-2099-review-replicating-a-sci-fi-world-on-prime-bdb50fa5?mod=rss_artsculture",
    "date": "2026-11-24",
@@ -251,15 +269,6 @@
    "blurb": "The museum showcases rare loans from Paris’s Centre Pompidou and a re-creation of Brancusi’s studio to stage a revelatory examination of his singular creative world.",
    "image": "https://opinion-images.wsj.net/im-30358931",
    "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘A Whole System Of’ and ‘Zo’ Review: Matthew Shipp and William Parker’s Unbreakable Bond",
-   "url": "https://www.wsj.com/arts-culture/music/a-whole-system-of-and-zo-review-matthew-shipp-and-william-parkers-unbreakable-bond-d5b0e183?mod=rss_artsculture",
-   "date": "2026-11-23",
-   "blurb": "A new album and a reissue of a 1993 record from the piano-bass duo highlight an intuitive musical connection that has only deepened over the decades.",
-   "image": "https://opinion-images.wsj.net/im-71234128",
-   "section": "Music Review"
   },
   {
    "source": "WSJ Review",
@@ -328,6 +337,33 @@
  "Goings On": [
   {
    "source": "Goings On",
+   "title": "What Netflix’s “Pride and Prejudice” Adaptation Says About the Streaming Age",
+   "url": "https://www.newyorker.com/culture/on-television/every-generation-gets-the-pride-and-prejudice-it-deserves",
+   "date": "2026-12-03",
+   "blurb": "The Netflix adaptation, starring Emma Corrin and Jack Lowden, offers a bloodless romance and an unflattering mirror of the streaming age.",
+   "image": "https://media.newyorker.com/photos/6b0defe18d41964e7c964ba3/master/pass/Kang-P&P-01.jpg",
+   "section": "What We’re Watching"
+  },
+  {
+   "source": "Goings On",
+   "title": "The Glory and the Grind of Los Angeles",
+   "url": "https://www.newyorker.com/podcast/critics-at-large/the-glory-and-the-grind-of-los-angeles",
+   "date": "2026-12-03",
+   "blurb": "The city has become a text in itself, the site of an ongoing story in which dreamers and hustlers vie for their piece of Hollywood glamour. The new film “The Further Mis-Adventures of Cliff Booth” adds to that mythology.",
+   "image": "https://media.newyorker.com/photos/650b59e2f49b447c4924fa7b/master/pass/CAL-WEB.png",
+   "section": "Critics"
+  },
+  {
+   "source": "Goings On",
+   "title": "The Revolution Is Over in “The Further Mis-Adventures of Cliff Booth”",
+   "url": "https://www.newyorker.com/culture/critics-notebook/the-revolution-is-over-in-the-further-mis-adventures-of-cliff-booth",
+   "date": "2026-12-02",
+   "blurb": "David Fincher and Quentin Tarantino’s sequel to “Once Upon a Time . . . in Hollywood,” starring Brad Pitt, is an unabashed seventies film, in which the only ideology left is that of Hollywood itself.",
+   "image": "https://media.newyorker.com/photos/6b0f3eed4d0b6aa859790b55/master/pass/Fry-Booth.jpg",
+   "section": "Critics"
+  },
+  {
+   "source": "Goings On",
    "title": "A Shadow History of Independent Cinema",
    "url": "https://www.newyorker.com/culture/the-front-row/a-shadow-history-of-independent-cinema",
    "date": "2026-11-27",
@@ -370,15 +406,6 @@
    "blurb": "In this new kind of show, an ensemble tells an individual’s story in unison, sometimes down to the thoughts inside her head.",
    "image": "https://media.newyorker.com/photos/6aeb62a47e2a6c54d6120c5f/master/pass/r50671.jpg",
    "section": "Theatre"
-  },
-  {
-   "source": "Goings On",
-   "title": "“Tip Toe” Is a Rare Outcry Against Social Revanchism",
-   "url": "https://www.newyorker.com/culture/on-television/tip-toe-is-a-rare-outcry-against-social-revanchism",
-   "date": "2026-10-30",
-   "blurb": "The gripping British show starring Alan Cumming is fuelled by panic over the erosion of progressive political and cultural gains.",
-   "image": "https://media.newyorker.com/photos/6ae266e3741767b5446fa27e/master/pass/Kang-Tip-Toe.jpg",
-   "section": "What We’re Watching"
   }
  ]
 }
