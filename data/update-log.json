@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-03T11:28:55.753Z",
+ "ran": "2026-12-04T10:16:42.096Z",
  "venueImages": {
   "ok": [
    "the-joyce-theater",
@@ -13,6 +13,7 @@
    "whitney-museum-of-american-art",
    "moma",
    "guggenheim",
+   "the-frick-collection",
    "neue-galerie",
    "noguchi-museum",
    "new-museum",
@@ -24,6 +25,8 @@
    "levy-gorvy-dayan",
    "p-wicked",
    "p-hamilton",
+   "p-the-lion-king",
+   "p-aladdin",
    "p-hadestown",
    "p-chicago",
    "p-harry-potter-and-the-cursed-child",
@@ -32,24 +35,12 @@
   ],
   "failed": [
    {
-    "id": "the-frick-collection",
-    "reason": "image HTTP 429"
-   },
-   {
     "id": "brooklyn-museum",
     "reason": "image HTTP 429"
    },
    {
     "id": "hauser-wirth",
-    "reason": "wikipedia HTTP 429"
-   },
-   {
-    "id": "p-the-lion-king",
-    "reason": "no wiki title set"
-   },
-   {
-    "id": "p-aladdin",
-    "reason": "no wiki title set"
+    "reason": "image HTTP 429"
    },
    {
     "id": "p-the-book-of-mormon",
@@ -197,10 +188,6 @@
   "failed": 0
  },
  "feedsFailed": [
-  {
-   "name": "WSJ Review",
-   "reason": "no articles found in feed"
-  },
   {
    "name": "WSJ Review",
    "reason": "no articles found in feed"

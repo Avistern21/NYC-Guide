@@ -2,6 +2,96 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "‘Rehearsals for a Revolution’ Review: An Intimate View of Iran",
+   "url": "https://www.wsj.com/arts-culture/film/rehearsals-for-a-revolution-review-an-intimate-view-of-iran-2c0b90f3?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "The filmmaker Pegah Ahangarani offers an appropriately somber, strikingly personal take on the nation’s tumultuous story since the 1979 revolution.",
+   "image": "https://opinion-images.wsj.net/im-98655542",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Art Detectives’ Review: Dead Bodies and a Stolen Bronze",
+   "url": "https://www.wsj.com/arts-culture/television/art-detectives-review-dead-bodies-and-a-stolen-bronze-e272ad37?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "The British series on Acorn TV, about a pair of investigators who specialize in crimes involving precious art, returns with a two-part special.",
+   "image": "https://opinion-images.wsj.net/im-84381264",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best Booths at Art Basel Miami Beach",
+   "url": "https://www.wsj.com/arts-culture/fine-art/the-best-booths-at-art-basel-miami-beach-airdigital-9674d531?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "While there’s not the usual shocking art at this year’s fair, a scaled-down Art Basel Miami still offers interesting selections in a wide range of media—from an interactive robotic installation to captivating paintings.",
+   "image": "https://opinion-images.wsj.net/im-94768516",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The Baddest Speechwriter of All’ Review: A Civil-Rights Hero Behind the Scenes",
+   "url": "https://www.wsj.com/arts-culture/television/the-baddest-speechwriter-of-all-review-a-civil-rights-hero-behind-the-scenes-e490466d?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "NBA star Stephen Curry co-directs a Netflix documentary short about Clarence B. Jones, a Hollywood entertainment lawyer who pivoted to work with Martin Luther King Jr.",
+   "image": "https://opinion-images.wsj.net/im-42692273",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Behemoth!’ Review: Pedro Pascal in a Finely Orchestrated Drama",
+   "url": "https://www.wsj.com/arts-culture/film/behemoth-review-pedro-pascal-in-a-finely-orchestrated-drama-f962675b?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "Tony Gilroy’s well-wrought character study stars the actor as a cellist trying to make sense of his life and relationships.",
+   "image": "https://opinion-images.wsj.net/im-46617607",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The Gilded Age’ Creator’s Lessons for Polite Behavior",
+   "url": "https://www.wsj.com/arts-culture/television/the-gilded-age-season-four-julian-fellowes-95f10e7c?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "Improve your parties with Julian Fellowes’ etiquette tips for being a good guest and host.",
+   "image": "https://images.wsj.net/im-11418014",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir",
+   "url": "https://www.wsj.com/arts-culture/film/ray-gunn-review-brad-birds-retrofuturist-film-noir-c2af0c86?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "The director of ‘The Incredibles’ and ‘Ratatouille’ returns with an animated detective story featuring the voices of Sam Rockwell and Scarlett Johansson.",
+   "image": "https://opinion-images.wsj.net/im-67147406",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
+   "image": "https://images.wsj.net/im-02969359",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_lifestyle",
+   "date": "2026-12-03",
+   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
+   "image": "https://images.wsj.net/im-02969359",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_lifestyle",
+   "date": "2026-12-03",
+   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
+   "image": "https://images.wsj.net/im-02969359",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
    "title": "The Best Art Exhibitions of 2026: History on Dazzling Display",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-best-art-exhibitions-of-2026-history-on-dazzling-display-771faec3?mod=rss_artsculture",
    "date": "2026-12-02",
@@ -34,42 +124,6 @@
    "date": "2026-12-02",
    "blurb": "The star, who died Tuesday, played Ebenezer Scrooge with thespian gravitas in “The Muppet Christmas Carol.”",
    "image": "https://images.wsj.net/im-63320546",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
-   "url": "https://www.wsj.com/arts-culture/fine-art/the-hirshhorn-museum-transforms-its-sculpture-gardenfor-the-worse-9bfb4834?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The Washington institution has robbed the garden, formerly a gem of the National Mall, of its essential feeling of introspection and enclosure.",
-   "image": "https://opinion-images.wsj.net/im-88389767",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Bend in the River’ Review: A Documentary on Time’s Flow",
-   "url": "https://www.wsj.com/arts-culture/television/the-bend-in-the-river-review-a-documentary-on-times-flow-745e5686?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "Coming to Netflix, director Robb Moss’s follow-up to two earlier films tracks the same group of friends and river-rafters across decades.",
-   "image": "https://opinion-images.wsj.net/im-30767509",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Idiots’ Review: Dimwits on a Mission on AMC+",
-   "url": "https://www.wsj.com/arts-culture/television/idiots-review-dimwits-on-a-mission-on-amc-4e998ee6?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "Two men are assigned to deliver a manipulative, privileged youth to rehab in this road movie from Macon Blair.",
-   "image": "https://opinion-images.wsj.net/im-26793538",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Remembering Michael Caine, an Actor of Great Gifts and No Pretense",
-   "url": "https://www.wsj.com/arts-culture/film/remembering-michael-caine-an-actor-of-great-gifts-and-no-pretense-b4280ab1?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The British performer, who died Tuesday at age 93, brought his considerable Cockney charm and talent to a career that ranged from 1966’s ‘Alfie’ to the ‘Dark Knight’ movies.",
-   "image": "https://opinion-images.wsj.net/im-07810247",
    "section": "Film & TV"
   },
   {
@@ -107,6 +161,42 @@
    "blurb": "The conflict between Mike Love’s more commercial approach and Brian Wilson’s wildly praised creative genius caused strain.",
    "image": "https://images.wsj.net/im-74780483",
    "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The Bend in the River’ Review: A Documentary on Time’s Flow",
+   "url": "https://www.wsj.com/arts-culture/television/the-bend-in-the-river-review-a-documentary-on-times-flow-745e5686?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "Coming to Netflix, director Robb Moss’s follow-up to two earlier films tracks the same group of friends and river-rafters across decades.",
+   "image": "https://opinion-images.wsj.net/im-30767509",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Idiots’ Review: Dimwits on a Mission on AMC+",
+   "url": "https://www.wsj.com/arts-culture/television/idiots-review-dimwits-on-a-mission-on-amc-4e998ee6?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "Two men are assigned to deliver a manipulative, privileged youth to rehab in this road movie from Macon Blair.",
+   "image": "https://opinion-images.wsj.net/im-26793538",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
+   "url": "https://www.wsj.com/arts-culture/fine-art/the-hirshhorn-museum-transforms-its-sculpture-gardenfor-the-worse-9bfb4834?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The Washington institution has robbed the garden, formerly a gem of the National Mall, of its essential feeling of introspection and enclosure.",
+   "image": "https://opinion-images.wsj.net/im-88389767",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Remembering Michael Caine, an Actor of Great Gifts and No Pretense",
+   "url": "https://www.wsj.com/arts-culture/film/remembering-michael-caine-an-actor-of-great-gifts-and-no-pretense-b4280ab1?mod=rss_artsculture",
+   "date": "2026-12-01",
+   "blurb": "The British performer, who died Tuesday at age 93, brought his considerable Cockney charm and talent to a career that ranged from 1966’s ‘Alfie’ to the ‘Dark Knight’ movies.",
+   "image": "https://opinion-images.wsj.net/im-07810247",
+   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -155,15 +245,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Beach Boys Frontman Mike Love, the Voice of California Cool, Dies at 85",
-   "url": "https://www.wsj.com/arts-culture/music/beach-boys-frontman-mike-love-the-voice-of-california-cool-dies-at-85-13e5d0e9?mod=rss_artsculture",
-   "date": "2026-11-29",
-   "blurb": "The singer and songwriter, who wrote some of the group’s biggest hits and famously clashed with his bandmates, toured into his 80s.",
-   "image": "https://images.wsj.net/im-31271624",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Arts Calendar: Happenings for the Week of November 29",
    "url": "https://www.wsj.com/arts-culture/fine-art/arts-calendar-happenings-for-the-week-of-november-29-airdigital-6ab36fe5?mod=rss_artsculture",
    "date": "2026-11-29",
@@ -191,42 +272,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Hard Art’ Review: Between Identity and Invention at MoMA PS1",
-   "url": "https://www.wsj.com/arts-culture/fine-art/hard-art-review-between-identity-and-invention-at-moma-ps1-airdigital-350c91f9?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "An exhibition looks at abstract art made by black Americans, highlighting the ways they engaged with the history of non-objectivity while forging their own path.",
-   "image": "https://opinion-images.wsj.net/im-84292975",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Best Movies of 2026: Hollywood Bounces Back",
-   "url": "https://www.wsj.com/arts-culture/film/the-best-movies-of-2026-hollywood-bounces-back-ad503cb9?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "This year was one of commercial and creative rebounds for the film industry, with soaring epics like ‘The Odyssey’ and such smaller-scale character studies as ‘Wild Horse Nine.’",
-   "image": "https://opinion-images.wsj.net/im-12229452",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The 13 New Movies and Shows to See This Holiday Season",
-   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-in-december-2026-7a05d07f?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "Big blockbusters, emotional indies and a highly anticipated “Harry Potter” remake to watch when you’ve run out of things to talk about with family.",
-   "image": "https://images.wsj.net/im-59559317",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Roger Miller: Wit, Wisdom, and Wonder’ Review: A Man’s Country Cool",
-   "url": "https://www.wsj.com/arts-culture/music/roger-miller-wit-wisdom-and-wonder-review-a-mans-country-cool-7c3dfd66?mod=rss_artsculture",
-   "date": "2026-11-26",
-   "blurb": "An exhibition at Nashville’s Country Music Hall of Fame and Museum presents the story of the singer-songwriter whose career crossed into pop and even Broadway.",
-   "image": "https://opinion-images.wsj.net/im-46082801",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "What Makes a Perfect Apple? Readers Respond",
    "url": "https://www.wsj.com/arts-culture/food-cooking/what-makes-a-perfect-apple-readers-respond-f761c569?mod=rss_artsculture",
    "date": "2026-11-26",
@@ -242,33 +287,6 @@
    "blurb": "A miserable man arrives in a village that is home to a boy who seemingly relieves people of their suffering in Paolo Strippoli’s unsettling feature on Shudder.",
    "image": "https://opinion-images.wsj.net/im-47679807",
    "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Blade Runner 2099’ Review: Replicating a Sci-Fi World on Prime",
-   "url": "https://www.wsj.com/arts-culture/television/blade-runner-2099-review-replicating-a-sci-fi-world-on-prime-bdb50fa5?mod=rss_artsculture",
-   "date": "2026-11-24",
-   "blurb": "Michelle Yeoh and Hunter Schafer star in a satisfying series set 80 years after the original film, when humanoids have usurped humans.",
-   "image": "https://opinion-images.wsj.net/im-95961564",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "What to Watch This Thanksgiving",
-   "url": "https://www.wsj.com/arts-culture/television/what-to-watch-this-thanksgiving-4b858dd2?mod=rss_artsculture",
-   "date": "2026-11-24",
-   "blurb": "A menu of fitting holiday entertainment, for before or after the feast.",
-   "image": "https://opinion-images.wsj.net/im-33562218",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Brancusi: The Artist and His Studio’ Review: At MoMA, a Sculptor in His Element",
-   "url": "https://www.wsj.com/arts-culture/fine-art/brancusi-the-artist-and-his-studio-review-at-moma-a-sculptor-in-his-element-4da9f714?mod=rss_artsculture",
-   "date": "2026-11-24",
-   "blurb": "The museum showcases rare loans from Paris’s Centre Pompidou and a re-creation of Brancusi’s studio to stage a revelatory examination of his singular creative world.",
-   "image": "https://opinion-images.wsj.net/im-30358931",
-   "section": "Art Review"
   },
   {
    "source": "WSJ Review",
@@ -299,29 +317,11 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Paris Couture’ Review: Seams and High Style in Minneapolis",
-   "url": "https://www.wsj.com/arts-culture/fine-art/paris-couture-review-seams-and-high-style-in-minneapolis-683bcced?mod=rss_artsculture",
-   "date": "2026-11-21",
-   "blurb": "The Minneapolis Institute of Art features more than 80 couture masterpieces in an exhibition that traces the emergence of the elite industry and its shifting fashions.",
-   "image": "https://opinion-images.wsj.net/im-35826133",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "8 Gifts for Home Cooks That Can Last Many Lifetimes",
    "url": "https://www.wsj.com/arts-culture/food-cooking/best-cookware-gifts-dutch-oven-cast-iron-54838326?mod=rss_artsculture",
    "date": "2026-11-20",
    "blurb": "A beautifully made cast-iron skillet, a hand-cranked pasta machine and more built-to-last kitchen supplies for making meals and memories.",
    "image": "https://images.wsj.net/im-35594221",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Holiday Gift Books: Food",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/holiday-gift-books-food-e38ebb84?mod=rss_artsculture",
-   "date": "2026-11-19",
-   "blurb": "Three cookbooks offer recipes that range from the simple to the sumptuous.",
-   "image": "https://opinion-images.wsj.net/im-77600048",
    "section": "Food & Cooking"
   },
   {
