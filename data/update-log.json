@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-04T10:16:42.096Z",
+ "ran": "2026-12-05T10:01:43.879Z",
  "venueImages": {
   "ok": [
    "the-joyce-theater",
@@ -13,7 +13,7 @@
    "whitney-museum-of-american-art",
    "moma",
    "guggenheim",
-   "the-frick-collection",
+   "brooklyn-museum",
    "neue-galerie",
    "noguchi-museum",
    "new-museum",
@@ -25,8 +25,6 @@
    "levy-gorvy-dayan",
    "p-wicked",
    "p-hamilton",
-   "p-the-lion-king",
-   "p-aladdin",
    "p-hadestown",
    "p-chicago",
    "p-harry-potter-and-the-cursed-child",
@@ -35,12 +33,20 @@
   ],
   "failed": [
    {
-    "id": "brooklyn-museum",
+    "id": "the-frick-collection",
     "reason": "image HTTP 429"
    },
    {
     "id": "hauser-wirth",
     "reason": "image HTTP 429"
+   },
+   {
+    "id": "p-the-lion-king",
+    "reason": "no wiki title set"
+   },
+   {
+    "id": "p-aladdin",
+    "reason": "no wiki title set"
    },
    {
     "id": "p-the-book-of-mormon",

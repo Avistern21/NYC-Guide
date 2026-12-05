@@ -2,11 +2,47 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
-   "title": "‘Rehearsals for a Revolution’ Review: An Intimate View of Iran",
-   "url": "https://www.wsj.com/arts-culture/film/rehearsals-for-a-revolution-review-an-intimate-view-of-iran-2c0b90f3?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "The filmmaker Pegah Ahangarani offers an appropriately somber, strikingly personal take on the nation’s tumultuous story since the 1979 revolution.",
-   "image": "https://opinion-images.wsj.net/im-98655542",
+   "title": "16 Books We Read This Week",
+   "url": "https://www.wsj.com/opinion/16-books-we-read-this-week-17ff7b3c?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "The rise of military aviation, the father of modern ecology, filming ‘Frasier’ and more.",
+   "image": "https://opinion-images.wsj.net/im-86290246",
+   "section": "Arts Calendar"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "12 Great Wines for Under $20",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
+   "image": "https://images.wsj.net/im-98216381",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Giulio Romano’s Hall of the Giants: A Thrilling Renaissance Spectacle",
+   "url": "https://www.wsj.com/arts-culture/fine-art/giulio-romanos-hall-of-the-giants-a-thrilling-renaissance-spectacle-95c350b3?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "The fresco inside the Palazzo Te in Mantua, Italy, immerses the viewer in an Olympian power struggle.",
+   "image": "https://opinion-images.wsj.net/im-07558968",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Why Fans Think Every New Pop Star Is an Industry Plant",
+   "url": "https://www.wsj.com/arts-culture/music/why-fans-think-every-new-pop-star-is-an-industry-plant-8d56cd5f?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "Social media users questioned the popularity of many breakthrough artists, from Ella Langley to Geese.",
+   "image": "https://images.wsj.net/im-61578137",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Hollywood Tapped Warren Buffett Whenever It Needed an Approachable Money Man",
+   "url": "https://www.wsj.com/arts-culture/television/hollywood-tapped-warren-buffett-whenever-it-needed-an-approachable-money-man-952f7990?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "Over the years he played numerous roles, most based on himself.",
+   "image": "https://images.wsj.net/im-28122567",
    "section": "Film & TV"
   },
   {
@@ -20,6 +56,24 @@
   },
   {
    "source": "WSJ Review",
+   "title": "‘The Baddest Speechwriter of All’ Review: A Civil-Rights Hero Behind the Scenes",
+   "url": "https://www.wsj.com/arts-culture/television/the-baddest-speechwriter-of-all-review-a-civil-rights-hero-behind-the-scenes-e490466d?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "NBA star Stephen Curry co-directs a Netflix documentary short about Clarence B. Jones, a Hollywood entertainment lawyer who pivoted to work with Martin Luther King Jr.",
+   "image": "https://opinion-images.wsj.net/im-42692273",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The Gilded Age’ Creator’s Lessons for Polite Behavior",
+   "url": "https://www.wsj.com/arts-culture/television/the-gilded-age-season-four-julian-fellowes-95f10e7c?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "Improve your parties with Julian Fellowes’ etiquette tips for being a good guest and host.",
+   "image": "https://images.wsj.net/im-11418014",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
    "title": "The Best Booths at Art Basel Miami Beach",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-best-booths-at-art-basel-miami-beach-airdigital-9674d531?mod=rss_artsculture",
    "date": "2026-12-03",
@@ -29,11 +83,20 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘The Baddest Speechwriter of All’ Review: A Civil-Rights Hero Behind the Scenes",
-   "url": "https://www.wsj.com/arts-culture/television/the-baddest-speechwriter-of-all-review-a-civil-rights-hero-behind-the-scenes-e490466d?mod=rss_artsculture",
+   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_artsculture",
    "date": "2026-12-03",
-   "blurb": "NBA star Stephen Curry co-directs a Netflix documentary short about Clarence B. Jones, a Hollywood entertainment lawyer who pivoted to work with Martin Luther King Jr.",
-   "image": "https://opinion-images.wsj.net/im-42692273",
+   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
+   "image": "https://images.wsj.net/im-02969359",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Rehearsals for a Revolution’ Review: An Intimate View of Iran",
+   "url": "https://www.wsj.com/arts-culture/film/rehearsals-for-a-revolution-review-an-intimate-view-of-iran-2c0b90f3?mod=rss_artsculture",
+   "date": "2026-12-03",
+   "blurb": "The filmmaker Pegah Ahangarani offers an appropriately somber, strikingly personal take on the nation’s tumultuous story since the 1979 revolution.",
+   "image": "https://opinion-images.wsj.net/im-98655542",
    "section": "Film & TV"
   },
   {
@@ -47,30 +110,12 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘The Gilded Age’ Creator’s Lessons for Polite Behavior",
-   "url": "https://www.wsj.com/arts-culture/television/the-gilded-age-season-four-julian-fellowes-95f10e7c?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "Improve your parties with Julian Fellowes’ etiquette tips for being a good guest and host.",
-   "image": "https://images.wsj.net/im-11418014",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir",
    "url": "https://www.wsj.com/arts-culture/film/ray-gunn-review-brad-birds-retrofuturist-film-noir-c2af0c86?mod=rss_artsculture",
    "date": "2026-12-03",
    "blurb": "The director of ‘The Incredibles’ and ‘Ratatouille’ returns with an animated detective story featuring the voices of Sam Rockwell and Scarlett Johansson.",
    "image": "https://opinion-images.wsj.net/im-67147406",
    "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
-   "image": "https://images.wsj.net/im-02969359",
-   "section": "Food & Cooking"
   },
   {
    "source": "WSJ Review",
@@ -173,15 +218,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Idiots’ Review: Dimwits on a Mission on AMC+",
-   "url": "https://www.wsj.com/arts-culture/television/idiots-review-dimwits-on-a-mission-on-amc-4e998ee6?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "Two men are assigned to deliver a manipulative, privileged youth to rehab in this road movie from Macon Blair.",
-   "image": "https://opinion-images.wsj.net/im-26793538",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-hirshhorn-museum-transforms-its-sculpture-gardenfor-the-worse-9bfb4834?mod=rss_artsculture",
    "date": "2026-12-01",
@@ -200,93 +236,12 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Michael Caine, Cockney Striver Turned Oscar-Winning Actor, Dies at 93",
-   "url": "https://www.wsj.com/arts-culture/film/michael-caine-cockney-striver-turned-oscar-winning-actor-dies-at-93-0af1c115?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The British leading man, who played “Alfie” in the ’60s and Alfred in the “Dark Knight” trilogy, was a natural performer “incapable of an unreal moment.”",
-   "image": "https://images.wsj.net/im-58343255",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Andrew Scott on How He Constantly Learns From His Characters",
-   "url": "https://www.wsj.com/arts-culture/film/andrew-scott-on-how-he-constantly-learns-from-his-characters-f0f31400?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "Watch the actor reflect on what he learned about life from playing a dying actor, why he enjoys playing villains and more.",
-   "image": "https://images.wsj.net/im-98244535",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "What We Listened to This Fall",
-   "url": "https://www.wsj.com/arts-culture/music/what-we-listened-to-this-fall-a05667b4?mod=rss_artsculture",
-   "date": "2026-11-30",
-   "blurb": "Beck and Bernie Taupin issued folky records; Cameron Winter displayed his singular style at Carnegie Hall; archival releases highlighted the jazz brilliance of Jelly Roll Morton and Dave Holland; and much, much more.",
-   "image": "https://opinion-images.wsj.net/im-30823610",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Best TV Shows of 2026: Room for the Original",
-   "url": "https://www.wsj.com/arts-culture/television/the-best-tv-shows-of-2026-the-pitt-widows-bay-the-diplomat-american-classic-07755a4c?mod=rss_artsculture",
-   "date": "2026-11-30",
-   "blurb": "Amid a television landscape clogged with reboots and spinoffs, series such as ‘The Diplomat,’ ‘Widow’s Bay’ and ‘American Classic’ stood out.",
-   "image": "https://opinion-images.wsj.net/im-39499119",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "What to Watch: The 14 Best Movies and TV Shows of November",
-   "url": "https://www.wsj.com/arts-culture/film/what-to-watch-the-14-best-movies-and-tv-shows-of-november-3fd6a873?mod=rss_artsculture",
-   "date": "2026-11-30",
-   "blurb": "John Malkovich plays a longtime CIA agent, the making of ‘Rocky’ becomes an underdog drama of its own, Netflix’s spy series ‘Black Doves’ returns, and much, much more.",
-   "image": "https://opinion-images.wsj.net/im-92157125",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Arts Calendar: Happenings for the Week of November 29",
-   "url": "https://www.wsj.com/arts-culture/fine-art/arts-calendar-happenings-for-the-week-of-november-29-airdigital-6ab36fe5?mod=rss_artsculture",
-   "date": "2026-11-29",
-   "blurb": "Pedro Pascal is a cellist in crisis in ‘Behemoth!,’ a legal drama starring Rosamund Pike comes to Broadway, Art Basel and a tsunami of other creative events wash over Miami, and more.",
-   "image": "https://opinion-images.wsj.net/im-81764769",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Hunchback, Soul of Paris’ Review: A Netflix Twist on Victor Hugo",
-   "url": "https://www.wsj.com/arts-culture/television/the-hunchback-soul-of-paris-review-a-netflix-twist-on-victor-hugo-a3c3fafd?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "A French film starring Vincent Cassel loosely adapts the classic novel, moving it from the 15th century to the continuing political ferment of the 19th.",
-   "image": "https://opinion-images.wsj.net/im-33898393",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Cut Melon’: Jean-Siméon Chardin’s Luscious Still Life",
-   "url": "https://www.wsj.com/arts-culture/fine-art/the-cut-melon-jean-simeon-chardins-luscious-still-life-25d7de61?mod=rss_artsculture",
-   "date": "2026-11-27",
-   "blurb": "The 18th-century French painter raised the status of a formerly lowly genre through such works as this depiction of a fruit, the composition a harmonious celebration of everyday pleasures.",
-   "image": "https://opinion-images.wsj.net/im-69031373",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "What Makes a Perfect Apple? Readers Respond",
    "url": "https://www.wsj.com/arts-culture/food-cooking/what-makes-a-perfect-apple-readers-respond-f761c569?mod=rss_artsculture",
    "date": "2026-11-26",
    "blurb": "Our reporter went on a quest to find the crispest apple. Readers have opinions.",
    "image": "https://images.wsj.net/im-38867033",
    "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Holy Boy’ Review: Small-Town Italian Horror",
-   "url": "https://www.wsj.com/arts-culture/television/the-holy-boy-review-small-town-italian-horror-f6f528da?mod=rss_artsculture",
-   "date": "2026-11-25",
-   "blurb": "A miserable man arrives in a village that is home to a boy who seemingly relieves people of their suffering in Paolo Strippoli’s unsettling feature on Shudder.",
-   "image": "https://opinion-images.wsj.net/im-47679807",
-   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -323,18 +278,36 @@
    "blurb": "A beautifully made cast-iron skillet, a hand-cranked pasta machine and more built-to-last kitchen supplies for making meals and memories.",
    "image": "https://images.wsj.net/im-35594221",
    "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Jenufa’ Review: A Powerfully Grim Opera at the Met",
-   "url": "https://www.wsj.com/arts-culture/theater/jenufa-review-a-powerfully-grim-opera-at-the-met-9ae7d922?mod=rss_artsculture",
-   "date": "2026-11-18",
-   "blurb": "Leoš Janáček’s work about a mother who loses her child under horrific circumstances gets an astute production starring Asmik Grigorian; plus, at Carnegie Hall, Gustavo Dudamel conducted a sumptuous if theatrically…",
-   "image": "https://opinion-images.wsj.net/im-84447695",
-   "section": "Music Review"
   }
  ],
  "Goings On": [
+  {
+   "source": "Goings On",
+   "title": "Julianne Moore Embraces Method Madness in “The Debut”",
+   "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
+   "date": "2026-12-04",
+   "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
+   "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "The Best Movies of 2026",
+   "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
+   "date": "2026-12-04",
+   "blurb": "Our critics rank their favorite films of the year.",
+   "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "Jannis Kounellis Made the Disposable Beautiful",
+   "url": "https://www.newyorker.com/culture/goings-on/jannis-kounellis-made-the-disposable-beautiful",
+   "date": "2026-12-04",
+   "blurb": "Also: “The Fantasticks” with a twist, the comforting voice of Valerie June, “Mrs. Dalloway” set in Nigeria, and more.",
+   "image": "https://media.newyorker.com/photos/6b0f4594068e04bb66e3ad14/master/pass/h_3.01305873%20copy.jpg",
+   "section": "Goings On"
+  },
   {
    "source": "Goings On",
    "title": "What Netflix’s “Pride and Prejudice” Adaptation Says About the Streaming Age",
@@ -379,24 +352,6 @@
    "blurb": "Nutcrackers, carols, “Hallelujah”s, and more.",
    "image": "https://media.newyorker.com/photos/6afe7af5ddc9979bf03e4952/master/pass/Peter%20new%20yorkerfinal.jpg",
    "section": "Goings On"
-  },
-  {
-   "source": "Goings On",
-   "title": "The Look-at-Me Spectacle of Actors Playing Actors in “Elsinore” and “I Play Rocky”",
-   "url": "https://www.newyorker.com/culture/the-current-cinema/the-look-at-me-spectacle-of-actors-playing-actors-in-elsinore-and-i-play-rocky",
-   "date": "2026-11-20",
-   "blurb": "The lead performances outshine the cliché-ridden filmmaking in two new biographical dramas about actors defying the odds.",
-   "image": "https://media.newyorker.com/photos/6afb7c9130a633b1179c6ee5/master/pass/Chang-Elsinore.jpg",
-   "section": "Theatre"
-  },
-  {
-   "source": "Goings On",
-   "title": "“All of a Sudden” Exalts the Power of Talk",
-   "url": "https://www.newyorker.com/magazine/2026/11/30/all-of-a-sudden-movie-review",
-   "date": "2026-11-20",
-   "blurb": "Ryûsuke Hamaguchi’s new film explores emotional connections at the end of life.",
-   "image": "https://media.newyorker.com/photos/6afdb62bb87bacf93a7f6827/master/pass/r50643.jpg",
-   "section": "Cinema"
   },
   {
    "source": "Goings On",
