@@ -47,6 +47,15 @@
   },
   {
    "source": "WSJ Review",
+   "title": "12 Great Wines for Under $20",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_lifestyle",
+   "date": "2026-12-04",
+   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
+   "image": "https://images.wsj.net/im-98216381",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
    "title": "‘Art Detectives’ Review: Dead Bodies and a Stolen Bronze",
    "url": "https://www.wsj.com/arts-culture/television/art-detectives-review-dead-bodies-and-a-stolen-bronze-e272ad37?mod=rss_artsculture",
    "date": "2026-12-03",
@@ -283,20 +292,20 @@
  "Goings On": [
   {
    "source": "Goings On",
-   "title": "Julianne Moore Embraces Method Madness in “The Debut”",
-   "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
-   "date": "2026-12-04",
-   "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
-   "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
-   "section": "Cinema"
-  },
-  {
-   "source": "Goings On",
    "title": "The Best Movies of 2026",
    "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
    "date": "2026-12-04",
    "blurb": "Our critics rank their favorite films of the year.",
    "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "Julianne Moore Embraces Method Madness in “The Debut”",
+   "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
+   "date": "2026-12-04",
+   "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
+   "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
    "section": "Cinema"
   },
   {
@@ -334,24 +343,6 @@
    "blurb": "David Fincher and Quentin Tarantino’s sequel to “Once Upon a Time . . . in Hollywood,” starring Brad Pitt, is an unabashed seventies film, in which the only ideology left is that of Hollywood itself.",
    "image": "https://media.newyorker.com/photos/6b0f3eed4d0b6aa859790b55/master/pass/Fry-Booth.jpg",
    "section": "Critics"
-  },
-  {
-   "source": "Goings On",
-   "title": "A Shadow History of Independent Cinema",
-   "url": "https://www.newyorker.com/culture/the-front-row/a-shadow-history-of-independent-cinema",
-   "date": "2026-11-27",
-   "blurb": "Why some of America’s best movies have gone all but unseen.",
-   "image": "https://media.newyorker.com/photos/6b05f50085828e16649ba2bf/master/pass/Voidfilmsfinal3.jpg",
-   "section": "Cinema"
-  },
-  {
-   "source": "Goings On",
-   "title": "Celebrating the Holidays in N.Y.C.",
-   "url": "https://www.newyorker.com/culture/goings-on/celebrating-the-holidays-in-nyc",
-   "date": "2026-11-27",
-   "blurb": "Nutcrackers, carols, “Hallelujah”s, and more.",
-   "image": "https://media.newyorker.com/photos/6afe7af5ddc9979bf03e4952/master/pass/Peter%20new%20yorkerfinal.jpg",
-   "section": "Goings On"
   },
   {
    "source": "Goings On",
