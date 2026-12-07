@@ -2,6 +2,33 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "The Newest Fine-Dining Trend Is Also the Oldest",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_artsculture",
+   "date": "2026-12-06",
+   "blurb": "Why more chefs are embracing live-fire cooking over open flames.",
+   "image": "https://images.wsj.net/im-02784159",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Arts Calendar: Happenings for the Week of December 6",
+   "url": "https://www.wsj.com/arts-culture/arts-calendar-happenings-for-the-week-of-december-6-airdigital-273f6d30?mod=rss_artsculture",
+   "date": "2026-12-06",
+   "blurb": "Julianne Moore plays a community-theater actress in ‘The Debut,’ ‘The Murder of JonBenét Ramsey’ on Netflix revisits a horrifying crime, ‘Galileo’ brings the polymath to Broadway, and more.",
+   "image": "https://opinion-images.wsj.net/im-86461689",
+   "section": "Arts Calendar"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Newest Fine-Dining Trend Is Also the Oldest",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_style",
+   "date": "2026-12-06",
+   "blurb": "Why more chefs are embracing live-fire cooking over open flames.",
+   "image": "https://images.wsj.net/im-02784159",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
    "title": "16 Books We Read This Week",
    "url": "https://www.wsj.com/opinion/16-books-we-read-this-week-17ff7b3c?mod=rss_artsculture",
    "date": "2026-12-04",
@@ -44,15 +71,6 @@
    "blurb": "Over the years he played numerous roles, most based on himself.",
    "image": "https://images.wsj.net/im-28122567",
    "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "12 Great Wines for Under $20",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_lifestyle",
-   "date": "2026-12-04",
-   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
-   "image": "https://images.wsj.net/im-98216381",
-   "section": "Food & Cooking"
   },
   {
    "source": "WSJ Review",

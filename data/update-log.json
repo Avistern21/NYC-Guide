@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-06T09:59:38.681Z",
+ "ran": "2026-12-07T10:28:33.760Z",
  "venueImages": {
   "ok": [
    "the-joyce-theater",
@@ -14,18 +14,19 @@
    "moma",
    "guggenheim",
    "the-frick-collection",
-   "brooklyn-museum",
    "neue-galerie",
    "noguchi-museum",
    "new-museum",
    "the-studio-museum-in-harlem",
+   "international-center-of-photography",
    "david-zwirner",
    "gagosian",
-   "hauser-wirth",
    "gladstone-gallery",
    "levy-gorvy-dayan",
    "p-wicked",
    "p-hamilton",
+   "p-the-lion-king",
+   "p-aladdin",
    "p-hadestown",
    "p-chicago",
    "p-harry-potter-and-the-cursed-child",
@@ -34,16 +35,12 @@
   ],
   "failed": [
    {
-    "id": "international-center-of-photography",
+    "id": "brooklyn-museum",
     "reason": "image HTTP 429"
    },
    {
-    "id": "p-the-lion-king",
-    "reason": "no wiki title set"
-   },
-   {
-    "id": "p-aladdin",
-    "reason": "no wiki title set"
+    "id": "hauser-wirth",
+    "reason": "image HTTP 429"
    },
    {
     "id": "p-the-book-of-mormon",
@@ -189,11 +186,5 @@
  "showImages": {
   "ok": 0,
   "failed": 0
- },
- "feedsFailed": [
-  {
-   "name": "WSJ Review",
-   "reason": "no articles found in feed"
-  }
- ]
+ }
 }
