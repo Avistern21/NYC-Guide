@@ -2,6 +2,15 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "Top 2027 Golden Globes Nominees: From ‘The Odyssey’ to ‘The Invite’",
+   "url": "https://www.wsj.com/arts-culture/film/2027-golden-globes-nominees-odyssey-invite-7d6932f7?mod=rss_artsculture",
+   "date": "2026-12-07",
+   "blurb": "In television, “Beef” and “East of Eden” earned nods.",
+   "image": "https://images.wsj.net/im-18063825",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
    "title": "The Newest Fine-Dining Trend Is Also the Oldest",
    "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_artsculture",
    "date": "2026-12-06",
@@ -38,15 +47,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "12 Great Wines for Under $20",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_artsculture",
-   "date": "2026-12-04",
-   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
-   "image": "https://images.wsj.net/im-98216381",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Giulio Romano’s Hall of the Giants: A Thrilling Renaissance Spectacle",
    "url": "https://www.wsj.com/arts-culture/fine-art/giulio-romanos-hall-of-the-giants-a-thrilling-renaissance-spectacle-95c350b3?mod=rss_artsculture",
    "date": "2026-12-04",
@@ -71,6 +71,24 @@
    "blurb": "Over the years he played numerous roles, most based on himself.",
    "image": "https://images.wsj.net/im-28122567",
    "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "12 Great Wines for Under $20",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
+   "image": "https://images.wsj.net/im-98216381",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "12 Great Wines for Under $20",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_lifestyle",
+   "date": "2026-12-04",
+   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
+   "image": "https://images.wsj.net/im-98216381",
+   "section": "Food & Cooking"
   },
   {
    "source": "WSJ Review",
@@ -296,26 +314,17 @@
    "blurb": "Andy Baraghani, an award-winning cookbook author, on his favorite dinner-party hack, how he zhuzhes up cottage cheese and why he’s keeping dishes at his new restaurant affordable.",
    "image": "https://images.wsj.net/im-21353800",
    "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "8 Gifts for Home Cooks That Can Last Many Lifetimes",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/best-cookware-gifts-dutch-oven-cast-iron-54838326?mod=rss_artsculture",
-   "date": "2026-11-20",
-   "blurb": "A beautifully made cast-iron skillet, a hand-cranked pasta machine and more built-to-last kitchen supplies for making meals and memories.",
-   "image": "https://images.wsj.net/im-35594221",
-   "section": "Food & Cooking"
   }
  ],
  "Goings On": [
   {
    "source": "Goings On",
-   "title": "The Best Movies of 2026",
-   "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
-   "date": "2026-12-04",
-   "blurb": "Our critics rank their favorite films of the year.",
-   "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
-   "section": "Cinema"
+   "title": "The Thirteen Best Albums of 2026",
+   "url": "https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026",
+   "date": "2026-12-07",
+   "blurb": "As pop music consolidated around big names and monochromatic sounds, these records stood out as imperfect, challenging, and thoroughly felt.",
+   "image": "https://media.newyorker.com/photos/6b133ca732b2222373c4e745/master/pass/FINAL_BA%20(sharper).gif",
+   "section": "Music"
   },
   {
    "source": "Goings On",
@@ -324,6 +333,15 @@
    "date": "2026-12-04",
    "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
    "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "The Best Movies of 2026",
+   "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
+   "date": "2026-12-04",
+   "blurb": "Our critics rank their favorite films of the year.",
+   "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
    "section": "Cinema"
   },
   {
