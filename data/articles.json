@@ -2,21 +2,66 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "‘Mix Tape’ Review: A Romance Gets a Reprise",
+   "url": "https://www.wsj.com/arts-culture/television/mix-tape-review-a-romance-gets-a-reprise-77a111bf?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "Jim Sturgess and Teresa Palmer star in a love story on AMC+ about a man and a woman reconnecting decades after she vanished from his life.",
+   "image": "https://opinion-images.wsj.net/im-10400216",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘In Waves’ Review: Netflix’s Stylishly Animated Surfing Drama",
+   "url": "https://www.wsj.com/arts-culture/television/in-waves-review-netflixs-stylishly-animated-surfing-drama-70ccd5a6?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "Phuong Mai Nguyen directs a young-adult romance set in Southern California, featuring the voices of Will Sharpe and Stephanie Hsu.",
+   "image": "https://opinion-images.wsj.net/im-23025738",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Worst Man in America’ Review: Slayyyter’s Pop Thrills",
+   "url": "https://www.wsj.com/arts-culture/music/worst-man-in-america-review-slayyyters-pop-thrills-f133becd?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "The singer issues her second album of the year, and it’s a gleefully brash, expertly executed collection.",
+   "image": "https://opinion-images.wsj.net/im-76019748",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
+   "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "He wrote an original musical for “The Debut,” which he also directed.",
+   "image": "https://images.wsj.net/im-58359604",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Big Food Is Betting That This Tea Will Be the Next Matcha",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/japanese-tea-hojicha-mccormick-9c1add1b?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "Hojicha, McCormick’s next flavor of the year, has a roasted, nutty taste that some say makes it “the tea for coffee drinkers.”",
+   "image": "https://images.wsj.net/im-11322223",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Big Food Is Betting That This Tea Will Be the Next Matcha",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/japanese-tea-hojicha-mccormick-9c1add1b?mod=rss_style",
+   "date": "2026-12-08",
+   "blurb": "Hojicha, McCormick’s next flavor of the year, has a roasted, nutty taste that some say makes it “the tea for coffee drinkers.”",
+   "image": "https://images.wsj.net/im-11322223",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
    "title": "Top 2027 Golden Globes Nominees: From ‘The Odyssey’ to ‘The Invite’",
    "url": "https://www.wsj.com/arts-culture/film/2027-golden-globes-nominees-odyssey-invite-7d6932f7?mod=rss_artsculture",
    "date": "2026-12-07",
    "blurb": "In television, “Beef” and “East of Eden” earned nods.",
    "image": "https://images.wsj.net/im-18063825",
    "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Newest Fine-Dining Trend Is Also the Oldest",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_artsculture",
-   "date": "2026-12-06",
-   "blurb": "Why more chefs are embracing live-fire cooking over open flames.",
-   "image": "https://images.wsj.net/im-02784159",
-   "section": "Food & Cooking"
   },
   {
    "source": "WSJ Review",
@@ -30,7 +75,7 @@
   {
    "source": "WSJ Review",
    "title": "The Newest Fine-Dining Trend Is Also the Oldest",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_style",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_artsculture",
    "date": "2026-12-06",
    "blurb": "Why more chefs are embracing live-fire cooking over open flames.",
    "image": "https://images.wsj.net/im-02784159",
@@ -38,21 +83,12 @@
   },
   {
    "source": "WSJ Review",
-   "title": "16 Books We Read This Week",
-   "url": "https://www.wsj.com/opinion/16-books-we-read-this-week-17ff7b3c?mod=rss_artsculture",
-   "date": "2026-12-04",
-   "blurb": "The rise of military aviation, the father of modern ecology, filming ‘Frasier’ and more.",
-   "image": "https://opinion-images.wsj.net/im-86290246",
-   "section": "Arts Calendar"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Giulio Romano’s Hall of the Giants: A Thrilling Renaissance Spectacle",
-   "url": "https://www.wsj.com/arts-culture/fine-art/giulio-romanos-hall-of-the-giants-a-thrilling-renaissance-spectacle-95c350b3?mod=rss_artsculture",
-   "date": "2026-12-04",
-   "blurb": "The fresco inside the Palazzo Te in Mantua, Italy, immerses the viewer in an Olympian power struggle.",
-   "image": "https://opinion-images.wsj.net/im-07558968",
-   "section": "Art Review"
+   "title": "The Newest Fine-Dining Trend Is Also the Oldest",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/open-fire-hearth-cooking-restaurants-8a1a86fc?mod=rss_style",
+   "date": "2026-12-06",
+   "blurb": "Why more chefs are embracing live-fire cooking over open flames.",
+   "image": "https://images.wsj.net/im-02784159",
+   "section": "Food & Cooking"
   },
   {
    "source": "WSJ Review",
@@ -71,6 +107,15 @@
    "blurb": "Over the years he played numerous roles, most based on himself.",
    "image": "https://images.wsj.net/im-28122567",
    "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Giulio Romano’s Hall of the Giants: A Thrilling Renaissance Spectacle",
+   "url": "https://www.wsj.com/arts-culture/fine-art/giulio-romanos-hall-of-the-giants-a-thrilling-renaissance-spectacle-95c350b3?mod=rss_artsculture",
+   "date": "2026-12-04",
+   "blurb": "The fresco inside the Palazzo Te in Mantua, Italy, immerses the viewer in an Olympian power struggle.",
+   "image": "https://opinion-images.wsj.net/im-07558968",
+   "section": "Art Review"
   },
   {
    "source": "WSJ Review",
@@ -263,24 +308,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "The Hirshhorn Museum Transforms Its Sculpture Garden—for the Worse",
-   "url": "https://www.wsj.com/arts-culture/fine-art/the-hirshhorn-museum-transforms-its-sculpture-gardenfor-the-worse-9bfb4834?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The Washington institution has robbed the garden, formerly a gem of the National Mall, of its essential feeling of introspection and enclosure.",
-   "image": "https://opinion-images.wsj.net/im-88389767",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Remembering Michael Caine, an Actor of Great Gifts and No Pretense",
-   "url": "https://www.wsj.com/arts-culture/film/remembering-michael-caine-an-actor-of-great-gifts-and-no-pretense-b4280ab1?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The British performer, who died Tuesday at age 93, brought his considerable Cockney charm and talent to a career that ranged from 1966’s ‘Alfie’ to the ‘Dark Knight’ movies.",
-   "image": "https://opinion-images.wsj.net/im-07810247",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "What Makes a Perfect Apple? Readers Respond",
    "url": "https://www.wsj.com/arts-culture/food-cooking/what-makes-a-perfect-apple-readers-respond-f761c569?mod=rss_artsculture",
    "date": "2026-11-26",
@@ -305,35 +332,35 @@
    "blurb": "The Wall Street Journal has taught you a lot about wine over the years. Let’s see how much you’ve picked up.",
    "image": "https://images.wsj.net/im-00067357",
    "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "His Recipes Made Him a Star. Now He’s Opening His First Restaurant.",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/andy-baraghani-kitchen-ditto-30863260?mod=rss_artsculture",
-   "date": "2026-11-22",
-   "blurb": "Andy Baraghani, an award-winning cookbook author, on his favorite dinner-party hack, how he zhuzhes up cottage cheese and why he’s keeping dishes at his new restaurant affordable.",
-   "image": "https://images.wsj.net/im-21353800",
-   "section": "Food & Cooking"
   }
  ],
  "Goings On": [
   {
    "source": "Goings On",
+   "title": "The Devilish Delights of “The Body”",
+   "url": "https://www.newyorker.com/culture/on-television/the-devilish-delights-of-the-body",
+   "date": "2026-12-08",
+   "blurb": "Quinn Shephard’s fizzy new series about a dance team at a Catholic high school resurrects the fashion and tortures of Y2K girlhood.",
+   "image": "https://media.newyorker.com/photos/6b13155b9fcbb021fb02730f/master/pass/Syme-The-Body.jpg",
+   "section": "What We’re Watching"
+  },
+  {
+   "source": "Goings On",
    "title": "The Thirteen Best Albums of 2026",
    "url": "https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "blurb": "As pop music consolidated around big names and monochromatic sounds, these records stood out as imperfect, challenging, and thoroughly felt.",
-   "image": "https://media.newyorker.com/photos/6b133ca732b2222373c4e745/master/pass/FINAL_BA%20(sharper).gif",
+   "image": "https://media.newyorker.com/clips/6b133c7e906bebceea9b9e02/master/pass/FINAL_BA_SQUARE.mp4",
    "section": "Music"
   },
   {
    "source": "Goings On",
-   "title": "Julianne Moore Embraces Method Madness in “The Debut”",
-   "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
-   "date": "2026-12-04",
-   "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
-   "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
-   "section": "Cinema"
+   "title": "La Monte Young’s Musical Vision Won’t Die with Him",
+   "url": "https://www.newyorker.com/culture/postscript/la-monte-youngs-musical-vision-wont-die-with-him",
+   "date": "2026-12-08",
+   "blurb": "Described by Brian Eno as “the daddy of us all,” the minimalist composer was an almost mythic figure who invented a profoundly influential musical language.",
+   "image": "https://media.newyorker.com/photos/6b16eece49b111a6d6fa39cd/master/pass/Robin-La-Monte-Young-2.jpg",
+   "section": "Theatre"
   },
   {
    "source": "Goings On",
@@ -342,6 +369,15 @@
    "date": "2026-12-04",
    "blurb": "Our critics rank their favorite films of the year.",
    "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "Julianne Moore Embraces Method Madness in “The Debut”",
+   "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
+   "date": "2026-12-04",
+   "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
+   "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
    "section": "Cinema"
   },
   {
@@ -361,15 +397,6 @@
    "blurb": "The Netflix adaptation, starring Emma Corrin and Jack Lowden, offers a bloodless romance and an unflattering mirror of the streaming age.",
    "image": "https://media.newyorker.com/photos/6b0defe18d41964e7c964ba3/master/pass/Kang-P&P-01.jpg",
    "section": "What We’re Watching"
-  },
-  {
-   "source": "Goings On",
-   "title": "The Glory and the Grind of Los Angeles",
-   "url": "https://www.newyorker.com/podcast/critics-at-large/the-glory-and-the-grind-of-los-angeles",
-   "date": "2026-12-03",
-   "blurb": "The city has become a text in itself, the site of an ongoing story in which dreamers and hustlers vie for their piece of Hollywood glamour. The new film “The Further Mis-Adventures of Cliff Booth” adds to that mythology.",
-   "image": "https://media.newyorker.com/photos/650b59e2f49b447c4924fa7b/master/pass/CAL-WEB.png",
-   "section": "Critics"
   },
   {
    "source": "Goings On",
