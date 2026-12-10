@@ -2,6 +2,42 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
+   "title": "‘Dune: Part Three’ Review: A Solemn Saga Returns",
+   "url": "https://www.wsj.com/arts-culture/film/dune-part-three-review-a-solemn-saga-returns-1cbd9392?mod=rss_artsculture",
+   "date": "2026-12-09",
+   "blurb": "Denis Villeneuve concludes his trilogy with a sprawling, visually overpowering entry starring Timothée Chalamet, Zendaya, Anya Taylor-Joy and Robert Pattinson.",
+   "image": "https://opinion-images.wsj.net/im-95544485",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Tetyana Berezhna on Ukraine’s Fight to Preserve Its Heritage",
+   "url": "https://www.wsj.com/arts-culture/fine-art/tetyana-berezhna-on-ukraines-fight-to-preserve-its-heritage-14cc82c4?mod=rss_artsculture",
+   "date": "2026-12-09",
+   "blurb": "The country’s minister of culture discusses her efforts to celebrate Ukrainian art and patrimony in the face of Russian destruction.",
+   "image": "https://opinion-images.wsj.net/im-77926627",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "The Best Classical Boxed Sets of 2026: A Millennium of Music",
+   "url": "https://www.wsj.com/arts-culture/music/the-best-classical-boxed-sets-of-2026-a-millennium-of-music-326e4c02?mod=rss_artsculture",
+   "date": "2026-12-09",
+   "blurb": "The year’s standout sets range from David Munrow’s foundational recordings of medieval and Renaissance music to collections from pianists Radu Lupu and Alexis Weissenberg.",
+   "image": "https://opinion-images.wsj.net/im-18345613",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "13 Elevated Gifts for the Ultimate Gourmand",
+   "url": "https://www.wsj.com/arts-culture/food-cooking/gourmand-gift-guide-3e617b9a?mod=rss_artsculture",
+   "date": "2026-12-09",
+   "blurb": "Nut butters, granolas and baking mixes make excellent gifts for the right home chef.",
+   "image": "https://images.wsj.net/im-42872829",
+   "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
    "title": "‘Mix Tape’ Review: A Romance Gets a Reprise",
    "url": "https://www.wsj.com/arts-culture/television/mix-tape-review-a-romance-gets-a-reprise-77a111bf?mod=rss_artsculture",
    "date": "2026-12-08",
@@ -29,21 +65,21 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
-   "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12?mod=rss_artsculture",
-   "date": "2026-12-08",
-   "blurb": "He wrote an original musical for “The Debut,” which he also directed.",
-   "image": "https://images.wsj.net/im-58359604",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Big Food Is Betting That This Tea Will Be the Next Matcha",
    "url": "https://www.wsj.com/arts-culture/food-cooking/japanese-tea-hojicha-mccormick-9c1add1b?mod=rss_artsculture",
    "date": "2026-12-08",
    "blurb": "Hojicha, McCormick’s next flavor of the year, has a roasted, nutty taste that some say makes it “the tea for coffee drinkers.”",
    "image": "https://images.wsj.net/im-11322223",
    "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
+   "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "He wrote an original musical for “The Debut,” which he also directed.",
+   "image": "https://images.wsj.net/im-58359604",
+   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -62,15 +98,6 @@
    "blurb": "In television, “Beef” and “East of Eden” earned nods.",
    "image": "https://images.wsj.net/im-18063825",
    "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Arts Calendar: Happenings for the Week of December 6",
-   "url": "https://www.wsj.com/arts-culture/arts-calendar-happenings-for-the-week-of-december-6-airdigital-273f6d30?mod=rss_artsculture",
-   "date": "2026-12-06",
-   "blurb": "Julianne Moore plays a community-theater actress in ‘The Debut,’ ‘The Murder of JonBenét Ramsey’ on Netflix revisits a horrifying crime, ‘Galileo’ brings the polymath to Broadway, and more.",
-   "image": "https://opinion-images.wsj.net/im-86461689",
-   "section": "Arts Calendar"
   },
   {
    "source": "WSJ Review",
@@ -218,15 +245,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_lifestyle",
-   "date": "2026-12-03",
-   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
-   "image": "https://images.wsj.net/im-02969359",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
    "title": "The Best Art Exhibitions of 2026: History on Dazzling Display",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-best-art-exhibitions-of-2026-history-on-dazzling-display-771faec3?mod=rss_artsculture",
    "date": "2026-12-02",
@@ -251,15 +269,6 @@
    "blurb": "Abstract Icelandic landscapes, animal-focused works and neofuturist sculptures were among the highlights at an otherwise unusually prosaic art fair.",
    "image": "https://opinion-images.wsj.net/im-42452260",
    "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "How Michael Caine Made This Over 30-Year-Old Movie Bigger Each Year",
-   "url": "https://www.wsj.com/arts-culture/film/michael-caine-the-muppet-christmas-carol-ebenezer-scrooge-0b209914?mod=rss_artsculture",
-   "date": "2026-12-02",
-   "blurb": "The star, who died Tuesday, played Ebenezer Scrooge with thespian gravitas in “The Muppet Christmas Carol.”",
-   "image": "https://images.wsj.net/im-63320546",
-   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -323,15 +332,6 @@
    "blurb": "The opera company, no longer at the Kennedy Center, presented impressive productions of two works this month at DAR Constitution Hall.",
    "image": "https://opinion-images.wsj.net/im-75661756",
    "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "How Much Do You Know About Wine? Take Our Test",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/wine-quiz-test-wine-knowledge-52087dd5?mod=rss_artsculture",
-   "date": "2026-11-22",
-   "blurb": "The Wall Street Journal has taught you a lot about wine over the years. Let’s see how much you’ve picked up.",
-   "image": "https://images.wsj.net/im-00067357",
-   "section": "Food & Cooking"
   }
  ],
  "Goings On": [
@@ -364,20 +364,20 @@
   },
   {
    "source": "Goings On",
-   "title": "The Best Movies of 2026",
-   "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
-   "date": "2026-12-04",
-   "blurb": "Our critics rank their favorite films of the year.",
-   "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
-   "section": "Cinema"
-  },
-  {
-   "source": "Goings On",
    "title": "Julianne Moore Embraces Method Madness in “The Debut”",
    "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
    "date": "2026-12-04",
    "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
    "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "The Best Movies of 2026",
+   "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
+   "date": "2026-12-04",
+   "blurb": "Our critics rank their favorite films of the year.",
+   "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
    "section": "Cinema"
   },
   {
@@ -397,15 +397,6 @@
    "blurb": "The Netflix adaptation, starring Emma Corrin and Jack Lowden, offers a bloodless romance and an unflattering mirror of the streaming age.",
    "image": "https://media.newyorker.com/photos/6b0defe18d41964e7c964ba3/master/pass/Kang-P&P-01.jpg",
    "section": "What We’re Watching"
-  },
-  {
-   "source": "Goings On",
-   "title": "The Revolution Is Over in “The Further Mis-Adventures of Cliff Booth”",
-   "url": "https://www.newyorker.com/culture/critics-notebook/the-revolution-is-over-in-the-further-mis-adventures-of-cliff-booth",
-   "date": "2026-12-02",
-   "blurb": "David Fincher and Quentin Tarantino’s sequel to “Once Upon a Time . . . in Hollywood,” starring Brad Pitt, is an unabashed seventies film, in which the only ideology left is that of Hollywood itself.",
-   "image": "https://media.newyorker.com/photos/6b0f3eed4d0b6aa859790b55/master/pass/Fry-Booth.jpg",
-   "section": "Critics"
   },
   {
    "source": "Goings On",
