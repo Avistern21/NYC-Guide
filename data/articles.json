@@ -2,21 +2,93 @@
  "WSJ Review": [
   {
    "source": "WSJ Review",
-   "title": "‘Dune: Part Three’ Review: A Solemn Saga Returns",
-   "url": "https://www.wsj.com/arts-culture/film/dune-part-three-review-a-solemn-saga-returns-1cbd9392?mod=rss_artsculture",
-   "date": "2026-12-09",
-   "blurb": "Denis Villeneuve concludes his trilogy with a sprawling, visually overpowering entry starring Timothée Chalamet, Zendaya, Anya Taylor-Joy and Robert Pattinson.",
-   "image": "https://opinion-images.wsj.net/im-95544485",
+   "title": "Don McLean Turned Grief and Turmoil Into ‘American Pie’",
+   "url": "https://www.wsj.com/arts-culture/music/don-mclean-american-pie-e109c956?mod=rss_artsculture",
+   "date": "2026-12-11",
+   "blurb": "The singer-songwriter, who died Thursday, made a nursery rhyme tinged with doom part of the American consciousness",
+   "image": "https://images.wsj.net/im-96005883",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The General’: Buster Keaton’s Spectacular Silent Comedy",
+   "url": "https://www.wsj.com/arts-culture/film/the-general-buster-keatons-spectacular-silent-comedy-0aa5dc0a?mod=rss_artsculture",
+   "date": "2026-12-11",
+   "blurb": "The century-old film, which stars the brilliant actor-director as an intrepid locomotive engineer during the Civil War, is full of imaginative gags and remarkable action sequences.",
+   "image": "https://opinion-images.wsj.net/im-90145809",
    "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
-   "title": "Tetyana Berezhna on Ukraine’s Fight to Preserve Its Heritage",
-   "url": "https://www.wsj.com/arts-culture/fine-art/tetyana-berezhna-on-ukraines-fight-to-preserve-its-heritage-14cc82c4?mod=rss_artsculture",
-   "date": "2026-12-09",
-   "blurb": "The country’s minister of culture discusses her efforts to celebrate Ukrainian art and patrimony in the face of Russian destruction.",
-   "image": "https://opinion-images.wsj.net/im-77926627",
+   "title": "George Michael Rules Christmas. Don’t Forget He Also Ruled Pop.",
+   "url": "https://www.wsj.com/arts-culture/music/george-michael-faith-tour-film-63ca8139?mod=rss_artsculture",
+   "date": "2026-12-11",
+   "blurb": "A new concert film, ‘George Michael: The Faith Tour,’ is a reminder of the singer’s other crowd-pleasers, including ‘Father Figure’",
+   "image": "https://images.wsj.net/im-73433405",
+   "section": "Music Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Timberlake’ Revisits Pop Star Drama as Music Documentaries Boom",
+   "url": "https://www.wsj.com/arts-culture/television/timberlake-revisits-pop-star-drama-as-music-documentaries-boom-55932c26?mod=rss_artsculture",
+   "date": "2026-12-11",
+   "blurb": "A four-part Apple TV series on the ’N Sync star enters a crowded market of music docs and biopics, where only the biggest names stand out.",
+   "image": "https://images.wsj.net/im-04520847",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Jean-Michel Basquiat’ Review: Netflix Tries to Pin Down the Painter",
+   "url": "https://www.wsj.com/arts-culture/television/jean-michel-basquiat-review-netflix-tries-to-pin-down-the-painter-be9859ce?mod=rss_artsculture",
+   "date": "2026-12-10",
+   "blurb": "Made with the participation of the artist’s family, this documentary offers a portrait of a man whose life and legacy are clouded by his own celebrity, iconography and tragedy.",
+   "image": "https://opinion-images.wsj.net/im-61857990",
    "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "A First Look at the $1 Billion Guggenheim Opening in Abu Dhabi",
+   "url": "https://www.wsj.com/arts-culture/fine-art/guggenheim-abu-dhabi-highlights-genhry-a56cc8ef?mod=rss_artsculture",
+   "date": "2026-12-10",
+   "blurb": "After 20 years in the making, the Frank Gehry-designed museum debuts under the shadow of war.",
+   "image": "https://images.wsj.net/im-62244652",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Rose’ Review: Sandra Hüller as a Soldier With a Secret",
+   "url": "https://www.wsj.com/arts-culture/film/rose-review-sandra-huller-as-a-soldier-with-a-secret-3a0e1473?mod=rss_artsculture",
+   "date": "2026-12-10",
+   "blurb": "Markus Schleinzer’s austere drama, set in 17th-century Germany, follows a woman and war veteran who lives and dresses as a man.",
+   "image": "https://opinion-images.wsj.net/im-18164091",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘The Debut’ Review: Julianne Moore’s Housewife Turned Diva",
+   "url": "https://www.wsj.com/arts-culture/film/the-debut-review-julianne-moores-housewife-turned-diva-f5f806f4?mod=rss_artsculture",
+   "date": "2026-12-10",
+   "blurb": "The actress stars in Jesse Eisenberg’s comedy as a woman who becomes obsessively invested in her part in a community-theater musical, helmed by a director played by Paul Giamatti.",
+   "image": "https://opinion-images.wsj.net/im-86461689",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Ink’ Review: A Danny Boyle Drama of Murdoch’s Media",
+   "url": "https://www.wsj.com/arts-culture/film/ink-review-a-danny-boyle-drama-of-murdochs-media-c12396ce?mod=rss_artsculture",
+   "date": "2026-12-10",
+   "blurb": "Guy Pearce plays the news tycoon in a film focused on the British tabloid the Sun.",
+   "image": "https://opinion-images.wsj.net/im-83783131",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Tender Loving Care’ Review: Mike Leigh’s Moving Farewell",
+   "url": "https://www.wsj.com/arts-culture/film/tender-loving-care-review-mike-leighs-moving-farewell-b3855904?mod=rss_artsculture",
+   "date": "2026-12-10",
+   "blurb": "Reportedly the 83-year-old English director’s final movie, this graceful drama follows two female social workers and a longtime married couple facing a crisis.",
+   "image": "https://opinion-images.wsj.net/im-11098628",
+   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -29,12 +101,39 @@
   },
   {
    "source": "WSJ Review",
+   "title": "Tetyana Berezhna on Ukraine’s Fight to Preserve Its Heritage",
+   "url": "https://www.wsj.com/arts-culture/fine-art/tetyana-berezhna-on-ukraines-fight-to-preserve-its-heritage-14cc82c4?mod=rss_artsculture",
+   "date": "2026-12-09",
+   "blurb": "The country’s minister of culture discusses her efforts to celebrate Ukrainian art and patrimony in the face of Russian destruction.",
+   "image": "https://opinion-images.wsj.net/im-77926627",
+   "section": "Art Review"
+  },
+  {
+   "source": "WSJ Review",
    "title": "13 Elevated Gifts for the Ultimate Gourmand",
    "url": "https://www.wsj.com/arts-culture/food-cooking/gourmand-gift-guide-3e617b9a?mod=rss_artsculture",
    "date": "2026-12-09",
    "blurb": "Nut butters, granolas and baking mixes make excellent gifts for the right home chef.",
    "image": "https://images.wsj.net/im-42872829",
    "section": "Food & Cooking"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Dune: Part Three’ Review: A Solemn Saga Returns",
+   "url": "https://www.wsj.com/arts-culture/film/dune-part-three-review-a-solemn-saga-returns-1cbd9392?mod=rss_artsculture",
+   "date": "2026-12-09",
+   "blurb": "Denis Villeneuve concludes his trilogy with a sprawling, visually overpowering entry starring Timothée Chalamet, Zendaya, Anya Taylor-Joy and Robert Pattinson.",
+   "image": "https://opinion-images.wsj.net/im-95544485",
+   "section": "Film & TV"
+  },
+  {
+   "source": "WSJ Review",
+   "title": "‘Worst Man in America’ Review: Slayyyter’s Pop Thrills",
+   "url": "https://www.wsj.com/arts-culture/music/worst-man-in-america-review-slayyyters-pop-thrills-f133becd?mod=rss_artsculture",
+   "date": "2026-12-08",
+   "blurb": "The singer issues her second album of the year, and it’s a gleefully brash, expertly executed collection.",
+   "image": "https://opinion-images.wsj.net/im-76019748",
+   "section": "Music Review"
   },
   {
    "source": "WSJ Review",
@@ -56,15 +155,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Worst Man in America’ Review: Slayyyter’s Pop Thrills",
-   "url": "https://www.wsj.com/arts-culture/music/worst-man-in-america-review-slayyyters-pop-thrills-f133becd?mod=rss_artsculture",
-   "date": "2026-12-08",
-   "blurb": "The singer issues her second album of the year, and it’s a gleefully brash, expertly executed collection.",
-   "image": "https://opinion-images.wsj.net/im-76019748",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Big Food Is Betting That This Tea Will Be the Next Matcha",
    "url": "https://www.wsj.com/arts-culture/food-cooking/japanese-tea-hojicha-mccormick-9c1add1b?mod=rss_artsculture",
    "date": "2026-12-08",
@@ -74,30 +164,12 @@
   },
   {
    "source": "WSJ Review",
-   "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
-   "url": "https://www.wsj.com/arts-culture/film/jesse-eisenberg-debut-ba2a8e12?mod=rss_artsculture",
-   "date": "2026-12-08",
-   "blurb": "He wrote an original musical for “The Debut,” which he also directed.",
-   "image": "https://images.wsj.net/im-58359604",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "Big Food Is Betting That This Tea Will Be the Next Matcha",
    "url": "https://www.wsj.com/arts-culture/food-cooking/japanese-tea-hojicha-mccormick-9c1add1b?mod=rss_style",
    "date": "2026-12-08",
    "blurb": "Hojicha, McCormick’s next flavor of the year, has a roasted, nutty taste that some say makes it “the tea for coffee drinkers.”",
    "image": "https://images.wsj.net/im-11322223",
    "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "Top 2027 Golden Globes Nominees: From ‘The Odyssey’ to ‘The Invite’",
-   "url": "https://www.wsj.com/arts-culture/film/2027-golden-globes-nominees-odyssey-invite-7d6932f7?mod=rss_artsculture",
-   "date": "2026-12-07",
-   "blurb": "In television, “Beef” and “East of Eden” earned nods.",
-   "image": "https://images.wsj.net/im-18063825",
-   "section": "Film & TV"
   },
   {
    "source": "WSJ Review",
@@ -155,42 +227,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "12 Great Wines for Under $20",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/12-great-wines-for-under-20-b80860c6?mod=rss_lifestyle",
-   "date": "2026-12-04",
-   "blurb": "These bottles will fulfill your holiday gifting, hosting and guesting responsibilities, without running you into the red.",
-   "image": "https://images.wsj.net/im-98216381",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Art Detectives’ Review: Dead Bodies and a Stolen Bronze",
-   "url": "https://www.wsj.com/arts-culture/television/art-detectives-review-dead-bodies-and-a-stolen-bronze-e272ad37?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "The British series on Acorn TV, about a pair of investigators who specialize in crimes involving precious art, returns with a two-part special.",
-   "image": "https://opinion-images.wsj.net/im-84381264",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Baddest Speechwriter of All’ Review: A Civil-Rights Hero Behind the Scenes",
-   "url": "https://www.wsj.com/arts-culture/television/the-baddest-speechwriter-of-all-review-a-civil-rights-hero-behind-the-scenes-e490466d?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "NBA star Stephen Curry co-directs a Netflix documentary short about Clarence B. Jones, a Hollywood entertainment lawyer who pivoted to work with Martin Luther King Jr.",
-   "image": "https://opinion-images.wsj.net/im-42692273",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Gilded Age’ Creator’s Lessons for Polite Behavior",
-   "url": "https://www.wsj.com/arts-culture/television/the-gilded-age-season-four-julian-fellowes-95f10e7c?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "Improve your parties with Julian Fellowes’ etiquette tips for being a good guest and host.",
-   "image": "https://images.wsj.net/im-11418014",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
    "title": "The Best Booths at Art Basel Miami Beach",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-best-booths-at-art-basel-miami-beach-airdigital-9674d531?mod=rss_artsculture",
    "date": "2026-12-03",
@@ -209,65 +245,11 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Rehearsals for a Revolution’ Review: An Intimate View of Iran",
-   "url": "https://www.wsj.com/arts-culture/film/rehearsals-for-a-revolution-review-an-intimate-view-of-iran-2c0b90f3?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "The filmmaker Pegah Ahangarani offers an appropriately somber, strikingly personal take on the nation’s tumultuous story since the 1979 revolution.",
-   "image": "https://opinion-images.wsj.net/im-98655542",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Behemoth!’ Review: Pedro Pascal in a Finely Orchestrated Drama",
-   "url": "https://www.wsj.com/arts-culture/film/behemoth-review-pedro-pascal-in-a-finely-orchestrated-drama-f962675b?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "Tony Gilroy’s well-wrought character study stars the actor as a cellist trying to make sense of his life and relationships.",
-   "image": "https://opinion-images.wsj.net/im-46617607",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir",
-   "url": "https://www.wsj.com/arts-culture/film/ray-gunn-review-brad-birds-retrofuturist-film-noir-c2af0c86?mod=rss_artsculture",
-   "date": "2026-12-03",
-   "blurb": "The director of ‘The Incredibles’ and ‘Ratatouille’ returns with an animated detective story featuring the voices of Sam Rockwell and Scarlett Johansson.",
-   "image": "https://opinion-images.wsj.net/im-67147406",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "These Apps Feed the Hunger for Human Connection Through Dining, Not Dating",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/these-apps-feed-the-hunger-for-human-connection-through-dining-not-dating-3df6ba15?mod=rss_lifestyle",
-   "date": "2026-12-03",
-   "blurb": "Their promise of low-stakes socializing—and food—has taken off as fatigue with traditional matchmaking apps has grown.",
-   "image": "https://images.wsj.net/im-02969359",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
    "title": "The Best Art Exhibitions of 2026: History on Dazzling Display",
    "url": "https://www.wsj.com/arts-culture/fine-art/the-best-art-exhibitions-of-2026-history-on-dazzling-display-771faec3?mod=rss_artsculture",
    "date": "2026-12-02",
    "blurb": "The year’s great shows ranged from the Renaissance wonders of Raphael and the Della Robbias to such modern artists as Jackson Pollock and Lee Krasner.",
    "image": "https://opinion-images.wsj.net/im-49306511",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Best Work at Untitled Art, Miami Beach",
-   "url": "https://www.wsj.com/arts-culture/fine-art/the-best-work-at-untitled-art-miami-beach-airdigital-c4837640?mod=rss_artsculture",
-   "date": "2026-12-02",
-   "blurb": "The annual fair is less exuberant than usual, but standout art emerged in the form of Surrealist works, Australian aboriginal paintings and sly critiques of consumerism.",
-   "image": "https://opinion-images.wsj.net/im-23495655",
-   "section": "Art Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Best Art at NADA Miami 2026",
-   "url": "https://www.wsj.com/arts-culture/fine-art/the-best-art-at-nada-miami-2026-airdigital-dd984701?mod=rss_artsculture",
-   "date": "2026-12-02",
-   "blurb": "Abstract Icelandic landscapes, animal-focused works and neofuturist sculptures were among the highlights at an otherwise unusually prosaic art fair.",
-   "image": "https://opinion-images.wsj.net/im-42452260",
    "section": "Art Review"
   },
   {
@@ -281,51 +263,6 @@
   },
   {
    "source": "WSJ Review",
-   "title": "‘Tom Petty and the Heartbreakers’ Turns 50",
-   "url": "https://www.wsj.com/arts-culture/music/tom-petty-and-the-heartbreakers-turns-50-767a40c1?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The band’s debut album is an energetic heartland-rock classic, full of clever stylistic shifts that nod to its influences.",
-   "image": "https://opinion-images.wsj.net/im-24035952",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Best Music of 2026: Many Happy Returns",
-   "url": "https://www.wsj.com/arts-culture/music/the-best-music-of-2026-many-happy-returns-2d484ea2?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "Among the year’s finest releases are albums from artists who hadn’t issued new LPs in several years—including Boards of Canada, the Olivia Tremor Control and the Strokes.",
-   "image": "https://opinion-images.wsj.net/im-80877427",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "The Family Fights Behind the Beach Boys’ Sunny Vibes",
-   "url": "https://www.wsj.com/arts-culture/music/the-family-fights-behind-the-beach-boys-sunny-vibes-7aeb8c28?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "The conflict between Mike Love’s more commercial approach and Brian Wilson’s wildly praised creative genius caused strain.",
-   "image": "https://images.wsj.net/im-74780483",
-   "section": "Music Review"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "‘The Bend in the River’ Review: A Documentary on Time’s Flow",
-   "url": "https://www.wsj.com/arts-culture/television/the-bend-in-the-river-review-a-documentary-on-times-flow-745e5686?mod=rss_artsculture",
-   "date": "2026-12-01",
-   "blurb": "Coming to Netflix, director Robb Moss’s follow-up to two earlier films tracks the same group of friends and river-rafters across decades.",
-   "image": "https://opinion-images.wsj.net/im-30767509",
-   "section": "Film & TV"
-  },
-  {
-   "source": "WSJ Review",
-   "title": "What Makes a Perfect Apple? Readers Respond",
-   "url": "https://www.wsj.com/arts-culture/food-cooking/what-makes-a-perfect-apple-readers-respond-f761c569?mod=rss_artsculture",
-   "date": "2026-11-26",
-   "blurb": "Our reporter went on a quest to find the crispest apple. Readers have opinions.",
-   "image": "https://images.wsj.net/im-38867033",
-   "section": "Food & Cooking"
-  },
-  {
-   "source": "WSJ Review",
    "title": "‘Madama Butterfly’ and ‘Nixon in China’ Review: Washington National Opera’s Triumphant Transition",
    "url": "https://www.wsj.com/arts-culture/theater/madama-butterfly-and-nixon-in-china-review-washington-national-operas-triumphant-transition-b0698711?mod=rss_artsculture",
    "date": "2026-11-23",
@@ -335,6 +272,51 @@
   }
  ],
  "Goings On": [
+  {
+   "source": "Goings On",
+   "title": "The Bittersweet Balm of Mike Leigh’s “Tender Loving Care”",
+   "url": "https://www.newyorker.com/culture/the-current-cinema/the-bittersweet-balm-of-mike-leighs-tender-loving-care",
+   "date": "2026-12-11",
+   "blurb": "In what may be the director’s final film, four characters face an uncertain future with warmth, humor, and hard-won grace.",
+   "image": "https://media.newyorker.com/photos/6b19aa0746e135dae7a4cd4c/master/pass/Chang-Tender%20Loving%20Care.jpg",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "The Worm Turns—Mostly for the Better—in “Dune: Part Three”",
+   "url": "https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review",
+   "date": "2026-12-11",
+   "blurb": "Rich in pulse-pounding action, Denis Villeneuve’s third Frank Herbert adaptation shrewdly ditches the cerebral for the visceral.",
+   "image": "https://media.newyorker.com/photos/6b19d25923127e994b87e582/master/pass/r50795.jpg",
+   "section": "Cinema"
+  },
+  {
+   "source": "Goings On",
+   "title": "Spiked Punch with Murray Hill, Justin Vivian Bond, and Sandra Bernhard",
+   "url": "https://www.newyorker.com/culture/goings-on/spiked-punch-with-murray-hill-justin-vivian-bond-and-sandra-bernhard",
+   "date": "2026-12-11",
+   "blurb": "Also: August Wilson’s moving “Seven Guitars,” Esperanza Spalding’s avant-garde experiment, Alvin Ailey’s winter season, and more.",
+   "image": "https://media.newyorker.com/photos/6b1b18c9f6a323f2accb07a7/master/pass/GO-final.png",
+   "section": "Goings On"
+  },
+  {
+   "source": "Goings On",
+   "title": "“Much Ado” on the Dance Floor",
+   "url": "https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway",
+   "date": "2026-12-10",
+   "blurb": "Jamie Lloyd’s Shakespeare adaptation is delightfully silly; Suzie Miller’s “Inter Alia” is both frenetic and harrowing.",
+   "image": "https://media.newyorker.com/photos/6b19d2590cebf1893d904bc6/master/pass/r50836.jpg",
+   "section": "Theatre"
+  },
+  {
+   "source": "Goings On",
+   "title": "In “The Body,” Femininity is a Religion",
+   "url": "https://www.newyorker.com/podcast/critics-at-large/in-the-body-femininity-is-a-religion",
+   "date": "2026-12-10",
+   "blurb": "The Netflix series combines elements of “The Crucible” and “Mean Girls” to explore the tyrannies and pleasures of teen girlhood.",
+   "image": "https://media.newyorker.com/photos/650b59e2f49b447c4924fa7b/master/pass/CAL-WEB.png",
+   "section": "Critics"
+  },
   {
    "source": "Goings On",
    "title": "The Devilish Delights of “The Body”",
@@ -361,24 +343,6 @@
    "blurb": "Described by Brian Eno as “the daddy of us all,” the minimalist composer was an almost mythic figure who invented a profoundly influential musical language.",
    "image": "https://media.newyorker.com/photos/6b16eece49b111a6d6fa39cd/master/pass/Robin-La-Monte-Young-2.jpg",
    "section": "Theatre"
-  },
-  {
-   "source": "Goings On",
-   "title": "Julianne Moore Embraces Method Madness in “The Debut”",
-   "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
-   "date": "2026-12-04",
-   "blurb": "In Jesse Eisenberg’s film, an emotionally neglected New Jersey homemaker is reborn as a community-theatre diva.",
-   "image": "https://media.newyorker.com/photos/6b0f5110f8841c380b177d4b/master/pass/r50755.jpg",
-   "section": "Cinema"
-  },
-  {
-   "source": "Goings On",
-   "title": "The Best Movies of 2026",
-   "url": "https://www.newyorker.com/culture/2026-in-review/the-best-movies-of-2026",
-   "date": "2026-12-04",
-   "blurb": "Our critics rank their favorite films of the year.",
-   "image": "https://media.newyorker.com/clips/6b1081981ab6604223d95f90/master/pass/NewYorker-2026-Movies-3KSquare.mp4",
-   "section": "Cinema"
   },
   {
    "source": "Goings On",

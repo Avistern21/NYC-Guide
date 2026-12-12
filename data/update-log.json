@@ -1,5 +1,5 @@
 {
- "ran": "2026-12-10T10:52:06.545Z",
+ "ran": "2026-12-12T02:26:16.099Z",
  "venueImages": {
   "ok": [
    "the-joyce-theater",
@@ -16,11 +16,12 @@
    "the-frick-collection",
    "brooklyn-museum",
    "neue-galerie",
-   "noguchi-museum",
+   "new-museum",
    "the-studio-museum-in-harlem",
    "international-center-of-photography",
    "david-zwirner",
    "gagosian",
+   "hauser-wirth",
    "gladstone-gallery",
    "levy-gorvy-dayan",
    "p-wicked",
@@ -33,12 +34,8 @@
   ],
   "failed": [
    {
-    "id": "new-museum",
-    "reason": "image HTTP 429"
-   },
-   {
-    "id": "hauser-wirth",
-    "reason": "wikipedia HTTP 429"
+    "id": "noguchi-museum",
+    "reason": "no wiki title set"
    },
    {
     "id": "p-the-lion-king",
@@ -180,7 +177,6 @@
   "whitney-museum-of-american-art": 0,
   "guggenheim": 0,
   "neue-galerie": 0,
-  "noguchi-museum": 0,
   "new-museum": 0,
   "the-studio-museum-in-harlem": 0,
   "international-center-of-photography": 0,
@@ -195,7 +191,7 @@
  },
  "feedsFailed": [
   {
-   "name": "Goings On",
+   "name": "WSJ Review",
    "reason": "no articles found in feed"
   }
  ]
